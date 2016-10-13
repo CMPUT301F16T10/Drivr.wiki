@@ -1,34 +1,32 @@
-(still under construction)
+###**PROJECT PART 2 ("Requirements Analysis, Prototyping, Project Plan")**
 
 **_October 14: Project Part 2 Due_**
 
 ---
 ###**PROJECT PART 3 (“Object-Oriented Analysis/Design”)**
 
-_(Option A: Reverse engineer the UML diagrams)_
+_Using UML diagram from part 2 for implementing the important classes/interfaces/relationships._
 
 **October 18:** At least 50% done non-UML parts of Project Part 3 (preferably 60-70%)
 
-**October 21:** Be done non-UML parts of Project Part 3, start UML diagrams
+**October 22:** Be done non-UML parts of Project Part 3
 
-**October 23:** Be done UML diagrams (reverse engineer this)
-
-_(Option B: Start with UML diagrams before advancing)_
-
-**October 16:** Be done UML diagrams
-
-**October 20:** At least 50% done remaining parts of Project Part 3 (preferably 60-70%)
-
-**October 23:** Done all of Project Part 3
+**October 23:** Make sure UML is up-to-date with anything added during Part 3.
 
 **_October 24: Project Part 3 Due_**
 
 ---
 ###**PROJECT PART 4 (“Half-way Prototype”)**
 
-(user stories done TBD (select at least 4 of 1, 2, 3, 4, 5, 8, 10), but 8 will likely done in Part 5 because online/offline stuff will probably be the hardest to implement)
+**_From October 25 to November 14 - 3 weeks_**
 
-**November 10:** Planned done date of Project Part 4
+**November 1:** Have User Stories 1 (Requests) and User Stories 5 (Accepting Requests) done
+
+(25% done total project)
+
+**November 10:** Planned done date of Project Part 4 - have User Stories 2 (Status) and User Stories 4 (Searching) done
+
+(50% done total project)
 
 **November 11-13:** Buffer days, used in two ways:
 
@@ -41,9 +39,17 @@ _(Option B: Start with UML diagrams before advancing)_
 ---
 ###**PROJECT PART 5 (“Final Prototype”)**
 
-(remaining user stories not selected implemented + new user story given)
+**_November 15 to November 28 - 2 weeks_**
 
-**November 24:** Planned done date of Project Part 5, shoot the video demo for it
+**November 19:** Have User Stories 3 (User Profile) and User Stories 10 (Location) done
+
+(75% done project)
+
+**November 24:** Planned done date of Project Part 5, have User Stories 8 (Offline behavior) and User Story TBD (given after Part 4) done
+
++ Shoot the video demo for it
+
+(100% done project)
 
 **November 25-27:** Buffer days, used only if we’re running behind or we need to tidy up our project
 
