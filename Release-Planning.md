@@ -1,3 +1,6 @@
+**Note: When I say "user stories", I mean both the user stories and the use cases associated to those stories.**
+---
+
 ###**PROJECT PART 2 ("Requirements Analysis, Prototyping, Project Plan")**
 
 **_October 14: Project Part 2 Due_**
