@@ -20,19 +20,23 @@ _Using UML diagram from part 2 for implementing the important classes/interfaces
 
 **_From October 25 to November 14 - 3 weeks_**
 
-**November 1:** Have User Stories 1 (Requests) and User Stories 5 (Accepting Requests) done
+_Make sure to do test driven development and comment while doing the user stories to make the test cases and JavaDoc parts much easier._
+
+**November 1:** Have User Stories 1 (Requests) and User Stories 10 (Location) done
 
 (25% done total project)
 
-**November 10:** Planned done date of Project Part 4 - have User Stories 2 (Status) and User Stories 4 (Searching) done
+**November 10:** Planned done date of Project Part 4
++ Have User Stories 5 (Accepting Requests) and User Stories 4 (Searching) done
++ Update UML diagram to reflect changes
++ Output JavaDoc from the comments
++ **Make sure that the code is demo-able!**
 
 (50% done total project)
 
 **November 11-13:** Buffer days, used in two ways:
-
-1) If done, continue working on the project to cut down the work needed for Project Part 5
-
-2) If not done, use these days to finish up Project Part 4
++ If done, clean up the code and continue working on the project to cut down the work needed for Project Part 5
++ If not done, use these days to finish up Project Part 4
 
 **_November 14: Project Part 4 Due_**
 
@@ -41,12 +45,19 @@ _Using UML diagram from part 2 for implementing the important classes/interfaces
 
 **_November 15 to November 28 - 2 weeks_**
 
-**November 19:** Have User Stories 3 (User Profile) and User Stories 10 (Location) done
+_Make sure to do test driven development and comment while doing the user stories to make the test cases and JavaDoc parts much easier (like Part 4)._
+
+**November 19:** 
++ Have User Stories 3 (User Profile) and User Stories 2 (Status) done
++ Have the use case for User Story TBD (given after part 4) done
 
 (75% done project)
 
-**November 24:** Planned done date of Project Part 5, have User Stories 8 (Offline behavior) and User Story TBD (given after Part 4) done
-
+**November 24:** Planned done date of Project Part 5
++ Have User Stories 8 (Offline behavior) and User Story TBD (given after Part 4) done
++ Update UML diagram
++ Output JavaDoc
++ Confirm app works as intended
 + Shoot the video demo for it
 
 (100% done project)
