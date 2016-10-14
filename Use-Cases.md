@@ -204,7 +204,7 @@
     1. The User cancels the operation before confirming the change.
         1. No changes are made.
 
-> Goal US 03.01.02
+> Goal US 03.02.01
 
 **UC 12** Show Information For Another User
 
