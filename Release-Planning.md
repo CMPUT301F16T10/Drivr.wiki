@@ -9,7 +9,9 @@
 ---
 ###**PROJECT PART 3 (“Object-Oriented Analysis/Design”)**
 
-_Using UML diagram from part 2 for implementing the important classes/interfaces/relationships._
+_Using UML diagram we have made during Part 2 for implementing the important classes/interfaces/relationships._
+
+**October ??:** Implement TA feedback (1-2 days after it becomes available).
 
 **October 18:** At least 50% done non-UML parts of Project Part 3 (preferably 60-70%)
 
@@ -26,6 +28,8 @@ _Using UML diagram from part 2 for implementing the important classes/interfaces
 
 _Make sure to do test driven development and comment while doing the user stories to make the test cases and JavaDoc parts much easier._
 
+**October/November ??:** Implement TA feedback (1-2 days after it becomes available).
+
 **November 1:** Have User Stories 1 (Requests) and User Stories 10 (Location) done
 
 (25% done total project)
@@ -33,7 +37,7 @@ _Make sure to do test driven development and comment while doing the user storie
 **November 10:** Planned done date of Project Part 4
 + Have User Stories 5 (Accepting Requests) and User Stories 4 (Searching) done
 + Update UML diagram to reflect changes
-+ Output JavaDoc from the comments
++ Output partial JavaDoc from the comments
 + **Make sure that the code is demo-able!**
 
 (50% done total project)
@@ -51,6 +55,8 @@ _Make sure to do test driven development and comment while doing the user storie
 
 _Make sure to do test driven development and comment while doing the user stories to make the test cases and JavaDoc parts much easier (like Part 4)._
 
+**November ??:** Implement TA feedback (1-2 days after it becomes available).
+
 **November 19:** 
 + Have User Stories 3 (User Profile) and User Stories 2 (Status) done
 + Have the use case for User Story TBD (given after part 4) done
@@ -59,8 +65,8 @@ _Make sure to do test driven development and comment while doing the user storie
 
 **November 24:** Planned done date of Project Part 5
 + Have User Stories 8 (Offline behavior) and User Story TBD (given after Part 4) done
-+ Update UML diagram
-+ Output JavaDoc
++ Update and finalize UML diagram
++ Output full JavaDoc
 + Confirm app works as intended
 + Shoot the video demo for it
 
