@@ -17,11 +17,12 @@ _Note: We already made a UML diagram during Part 2._
 
 **October 18:** At least 50% done UML for Project Part 3 (although I think we've already reached that point)
 
-> Classes and Relationships between Classes are finalized 
+> Classes, Relationships, and Interfaces between Classes are finalized.
 
 **October 23:** Be 100% done UML for Project Part 3
 
-> Methods and Attributes are finalized
+> Methods and Attributes are finalized.
+> Final notes and comments are useful and clear.  
 
 
 **_October 24: Project Part 3 Due_**
