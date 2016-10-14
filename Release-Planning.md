@@ -6,6 +6,8 @@
 
 **_October 14: Project Part 2 Due_**
 
+**_October 16: Individual Task and Peer Review_**
+
 ---
 ###**PROJECT PART 3 (“Object-Oriented Analysis/Design”)**
 
