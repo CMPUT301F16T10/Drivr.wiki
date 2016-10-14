@@ -6,7 +6,7 @@
 
 **_October 14: Project Part 2 Due_**
 
-**_October 16: Individual Task and Peer Review_**
+**_October 16: Individual Task and Peer Review_ for Part 2**
 
 ---
 ###**PROJECT PART 3 (“Object-Oriented Analysis/Design”)**
@@ -20,6 +20,8 @@ _Note: We already made a UML diagram during Part 2._
 **October 23:** Be 100% done UML for Project Part 3
 
 **_October 24: Project Part 3 Due_**
+
+**_October 26: Individual Task and Peer Review_ for Part 3**
 
 ---
 ###**PROJECT PART 4 (“Half-way Prototype”)**
@@ -47,6 +49,8 @@ _Make sure to do test driven development and comment while doing the user storie
 + If not done, use these days to finish up Project Part 4
 
 **_November 14: Project Part 4 Due_**
+
+**_November 15: Individual Task and Peer Review_ for Part 4**
 
 ---
 ###**PROJECT PART 5 (“Final Prototype”)**
