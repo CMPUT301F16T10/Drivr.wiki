@@ -1,6 +1,6 @@
 ## Requests
 
-**US 01.01.01** Rider Specifies Request Locations
+**UC 1** Rider Specifies Request Locations
 
 >   As a Rider, I want to request rides between two locations.
 
@@ -8,12 +8,14 @@
     1. Rider
 1. Basic Flow of Events
     1. Rider specifies the Destination Location and the Source Location.
-    2. The Application displays the Destination and Source Location and the Rider is able to request a ride.
+    2.  The Application displays the Destination and Source Location and the Rider is able to request a ride. 
 1. Alternate Flow of Events
     1. Source Location and/or Destination Location doesn’t exist.
         1. Ask for valid location.
+> Goal US 01.01.01
 
-**US 01.02.01** View Rider Requests
+
+**UC 2** View Rider Requests
 
 >   As a Rider, I want to see current Requests I have open.
 
@@ -23,12 +25,14 @@
     1. The Rider has Requests that are Pending.
 1. Basic Flow of Events
     1. The Rider selects the Requests view from the application.
-    2. The Application switches to a screen where the Requests are shown.
+    2. The Application switches to a screen where the Requests are shown. 
 1. Alternate Flow of Events
     1. There are no Requests.
         1. Nothing is shown.
 
-**US 01.03.01** Notify Rider Request Accepted
+> Goal US 01.02.01
+
+**UC 3** Notify Rider Request Accepted
 
 >   As a Rider, I want to be notified if my Request is Accepted.
 
@@ -39,12 +43,15 @@
     2. The Application notifies Drivers near the Source Location that there is a request nearby.
 1. Basic Flow of Events
     1. The Driver accepts a Request.
-    2. The Application sends a notification to the Rider informing him/her that the request has been Accepted.
+    2. The Application sends a notification to the Rider informing him/her that the request has been Accepted. 
+
 1. Alternate Flow of Events
     1. Driver does not Accept Request.
         1. Another Driver Accepts the Request.
 
-**US 01.04.01** Rider Cancels Requests
+> Goal US 01.03.01
+
+**UC 4** Rider Cancels Requests
 
 >   As a Rider, I want to cancel Requests.
 
@@ -56,14 +63,16 @@
     1. Use Case: View Rider Request.
     2. The Rider selects a Request.
     3. The Application gives the option to cancel a Request.
-    4. The Rider chooses to cancel a Request.
+    4. The Rider chooses to cancel a Request. 
 1. Postconditions
     1. The Request is cancelled.
 1. Alternate Flow of Events
     1. The Rider chooses not to cancel the Request.
         1. The Application does not take any Action.
+> Goal US 01.04.01
 
-**US 01.05.01** Rider Contacts Driver
+
+**UC 5** Rider Contacts Driver
 
 >   As a Rider, I want to be able to phone or email the Driver who Accepted a Request.
 
@@ -76,12 +85,15 @@
     1. Use Case: Notify Rider Request is Accepted.
     2. The User looks up the account of the Driver.
     3. The Application shows the Rider the Contact Information of the Driver.
-    4. The Rider contacts the Driver.
+    4. The Rider contacts the Driver. 
 1. Alternate Flow of Events
     1. The Rider cannot contact the Driver.
         1. The Rider will Confirm with another Driver.
+> Goal US 01.05.01
 
-**US 01.06.01** Rider Estimates Fare
+
+
+**UC 6** Rider Estimates Fare
 
 >   As a Rider, I want an estimate of a fair fare to offer to Drivers.
 
@@ -91,9 +103,11 @@
 1. Basic Flow of Events
     1. Use Case: Rider Specifies Request Locations.
     2. An Application computes an estimated Fare based on the specified Source Location and Destination Location.
-    3. The Rider is shown the estimate.
+    3. The Rider is shown the estimate. 
 
-**US 01.07.01** Rider Confirms And Pays
+> Goal US 01.06.01
+
+**UC 7** Rider Confirms And Pays
 
 >   As a Rider, I want to Confirm the completion of a Request and enable payment.
 
@@ -105,14 +119,15 @@
     1. Use Case: Notify Rider Request Accepted.
     2. Rider confirms with the Driver.
     2. Driver takes Rider to the desired location.
-    3. The Application allows the Rider to pay.
+    3. The Application allows the Rider to pay. 
 1. Alternate Flow of events
     1. Rider doesn’t make it to the Destination Location.
         1. Driver doesn’t get paid.
     1. Payment method fails.
         1. Find another payment method.
+> Goal US 01.07.01
 
-**US 01.08.01** Rider Confirms Driver Acceptance
+**UC 8** Rider Confirms Driver Acceptance
 
 >   As a Rider, I want to Confirm a Driver's Acceptance. This allows us to choose from a list of Acceptances if more than one Driver Accepts simultaneously.
 
@@ -122,14 +137,15 @@
 1. Basic Flow of Events
     1. The Application shows the Rider a list of Drivers who has Accepted the Request.
     2. The Rider select one Driver from the list.
-    3. The Application notifies the Driver that his Acceptance has been Confirmed and cancels remaining Drivers.
+    3. The Application notifies the Driver that his Acceptance has been Confirmed and cancels remaining Drivers. 
 1. Alternate Flow of Events
     1. User does not select a Driver.
         1. The Request will remain Pending.
+> Goal US 01.08.01
 
 ## Status
 
-**US 02.01.01** User Request Status
+**UC 9** User Request Status
 
 >   As a User, I want to see the status of a Request that I am involved in
 
@@ -139,11 +155,12 @@
     1. The User has done some noteworthy activity with a Request (making a Request or Accepting a Request).
 1. Basic Flow of Events
     1. The User can select to view a list of their Requests.
-    2. The Application shows a list of Requests and their status.
+    2. The Application shows a list of Requests and their status. 
+> Goal US 02.01.01
 
 ## User profile
 
-**US 03.01.01** Create User Profile
+**UC 10** Create User Profile
 
 >   As a User, I want a profile with a unique username and my contact information.
 
@@ -151,13 +168,15 @@
     1. User
 1. Basic Flow of Events
     1. User specifies username and contact information.
-    2. The Application prompts the User to enter a password.
+    2. The Application prompts the User to enter a password. 
 1. Alternate Flow of Events
     1. Username is already taken, or username length is too long or short.
         1. The Application prompts the User to create a different username.
     1. Contact information already exists.
         1. Inform User that Contact Information is already in the database.
         2. Send User an email associated with the username they set up before.
+> Goal US 03.01.01
+
 
 **US 03.02.01** Edit Profile Contact Information
 
