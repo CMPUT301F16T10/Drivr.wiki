@@ -2,4 +2,10 @@
 
 [Uber Info 2 (from uberestimate.com)](http://uberestimate.com/about-uber/)
 
-(still under construction)
+**Lyft**: [Lyft Info 1 (from lyftcalculator.com)](http://lyftcalculator.com/use-lyft)
+
+[Lyft Info 2 (from rideshareapps.com)](http://rideshareapps.com/how-the-lyft-app-works/)
+
+**Others**: ["Apps Like Uber" (from beebom.com)](http://beebom.com/apps-like-uber/)
+
+["Eight Uber Competitors Reinventing Taxi Apps" (from businessofapps.com)](http://www.businessofapps.com/eight-uber-competitors-reinventing-taxi-apps/)
