@@ -289,12 +289,13 @@
     1. Driver
 1. Preconditions
     1. The Driver is Offline.
+    2. The Driver has some Confirmed Requests.
 1. Basic Flow of Events
     1. The Driver selects Confirmed Requests list.
-    2. The most recent Confirmed Requests from the last time Driver was Online are shown.
-1. Alternate Flow of Events
-    1. The Driver goes Online.
-        1. List of Confirmed Requests are updated.
+    2. The most recent Confirmed Requests from the last time the Driver was Online are shown.
+1. Postcondition
+    1. The Driver opens the Application again at some point in the future.
+    2. The Offline list of Confirmed Requests are updated.
 
 **US 08.02.01** Rider View Requests Offline
 
@@ -304,12 +305,13 @@
     1. Rider
 1. Preconditions
     1. The Rider is Offline.
+    2. The Rider has already made some Requests.
 1. Basic Flow of Events
     1. The Rider selects to view the Requests.
     2. The most recent Requests from the last time the Rider was Online are shown.
-1. Alternate Flow of Events
-    1. The Rider becomes Online.
-        1. The Requests will update to show any changes since the Rider was last Online.
+1. Postcondition
+    1. The Rider opens the Application again at some point in the future.
+    2. The Requests will update to show any changes since the Rider was last Online.
 
 **US 08.03.01** Rider Makes Pending Requests
 
@@ -320,8 +322,8 @@
 1. Preconditions
     1. The Rider is Offline.
 1. Basic Flow of Events
-    1. The Rider is able to make Requests while Offline.
-    2. When the user goes Online again, the Requests are sent.
+    1. The Rider makes Requests while Offline.
+    2. When the user goes Online again, the Application sends any Requests made Offline.
 1. Alternate Flow of Events
     1. The Rider creates a Request then deletes it before going back Online.
         1. No Request is sent out.
@@ -335,8 +337,8 @@
 1. Preconditions
     1. The Driver is Offline
 1. Basic Flow of Events
-    1. The Driver Accepts a Request.
-    2. The Acceptance is saved locally.
+    1. The Driver Accepts a Request while Offline.
+    2. The Application saves the Acceptance locally.
 1. Postconditions
     1. The Driver becomes Online and the Request is registered.
 
