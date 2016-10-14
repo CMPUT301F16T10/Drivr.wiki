@@ -10,10 +10,10 @@ New users can sign up
 
 ### Main Page
 Users can enter new requests in the search bar and get more options by expanding the Floating action button.
-[[https://github.com/CMPUT301F16T10/Drivr/blob/master/docs/UIMockups/1.1-Screen%01-State%201.png]]
+[[https://github.com/CMPUT301F16T10/Drivr/blob/master/docs/UIMockups/1.1-Screen%201-State%201.png]]
 
 After expanding the FAB
-[[https://github.com/CMPUT301F16T10/Drivr/blob/master/docs/UIMockups/1.1-Screen%01-State%202.png]]
+[[https://github.com/CMPUT301F16T10/Drivr/blob/master/docs/UIMockups/1.1-Screen%201-State%202.png]]
 
 ### Request Creation
 Process of creating a new Request
