@@ -7,8 +7,8 @@
 1. Actors
     1. Rider
 1. Basic Flow of Events
-    1. Rider specifies the Destination Location.
-    2. Rider specifies a starting location.
+    1. Rider specifies the Destination Location and the Source Location.
+    2. The Application displays the Destination and Source Location and the Rider is able to request a ride.
 1. Alternate Flow of Events
     1. Source Location and/or Destination Location doesn’t exist.
         1. Ask for valid location.
@@ -19,9 +19,11 @@
 
 1. Actors
     1. Rider
+1. Precondition
+    1. The Rider has Requests that are Pending.
 1. Basic Flow of Events
-    1. The Rider selects the Requests view.
-    2. The Requests are shown.
+    1. The Rider selects the Requests view from the application.
+    2. The Application switches to a screen where the Requests are shown.
 1. Alternate Flow of Events
     1. There are no Requests.
         1. Nothing is shown.
@@ -34,10 +36,10 @@
     1. Rider
 1. Preconditions
     1. The Rider has made a Request.
+    2. The Application notifies Drivers near the Source Location that there is a request nearby.
 1. Basic Flow of Events
-    1. Drivers near the Source Location of the rider sees Request.
-    2. Driver Accepts the Request.
-    3. Rider receives notification that his/her Request has been Accepted.
+    1. The Driver accepts a Request
+    2. The Application sends a notification to the Rider informing him/her that the request has been Accepted.
 1. Alternate Flow of Events
     1. Driver does not Accept Request.
         1. Another Driver Accepts the Request.
@@ -49,13 +51,17 @@
 1. Actors
     1. Rider
 1. Preconditions
-    1. The Rider has made a Request.
+    1. The Rider has made one or more Requests.
 1. Basic Flow of Events
     1. Use Case: View Rider Request.
-    2. Each Request has the option to be cancelled.
-    3. The Rider chooses to cancel a Request.
+    2. The Rider selects a Request.
+    3. The Application gives the option to cancel a Request.
+    4. The Rider chooses to cancel a Request.
 1. Postconditions
     1. The Request is cancelled.
+1. Alternate Flow of Events
+    1. The Rider chooses not to cancel the Request.
+        1. The Application does not take any Action.
 
 **US 01.05.01** Rider Contacts Driver
 
@@ -65,13 +71,15 @@
     1. Rider
     2. Driver
 1. Preconditions
-    1. The Rider has made a Request.
-    2. The Driver has Accepted the Request.
+    1. The Driver has accepted a Request
 1. Basic Flow of Events
     1. Use Case: Notify Rider Request is Accepted.
-    2. The Rider is able to see the Driver’s contact profile including their contact information.
+    2. The User looks up the account of the Driver
+    3. The Application shows the Rider the Contact Information of the Driver
+    4. The Rider attempts to contact the Driver
 
 **US 01.06.01** Rider Estimates Fare
+
 >   As a Rider, I want an estimate of a fair fare to offer to Drivers.
 
 1. Actors
@@ -79,7 +87,7 @@
     2. Driver
 1. Basic Flow of Events
     1. Use Case: Rider Specifies Request Locations.
-    2. An estimate fare is computed based on the Source Location and Destination Locations.
+    2. An Application computes an estimated Fare based on the specified Source Location and Destination Location.
     3. The Rider is shown the estimate.
 
 **US 01.07.01** Rider Confirms And Pays
@@ -89,13 +97,12 @@
 1. Actors
     1. Rider
 1. Preconditions
-    1. The Rider has made a Request.
-    2. The Driver has Accepted the Request.
-    3. Rider and Driver agrees upon a fare.
+    1. A Driver Accepts a Request and agrees on a Fare with the Rider.
 1. Basic Flow of Events
     1. Use Case: Notify Rider Request Accepted.
+    2. Rider confirms with the Driver.
     2. Driver takes Rider to the desired location.
-    3. Rider pays using payment method.
+    3. The Application allows the Rider to pay.
 1. Alternate Flow of events
     1. Rider doesn’t make it to the Destination Location.
         1. Driver doesn’t get paid.
@@ -110,9 +117,9 @@
     1. Rider
     2. Driver
 1. Basic Flow of Events
-    1. The Rider is shown a list of possible Drivers.
-    2. The Rider may select one Driver from the list.
-    3. Use Case: Driver Offer Confirmed
+    1. The Application shows the Rider a list of Drivers who has Accepted the Request.
+    2. The Rider select one Driver from the list.
+    3. The Application notifies the Driver that his Acceptance has been Confirmed and cancels remaining Drivers.
 1. Alternate Flow of Events
     1. User does not select a Driver.
         1. The Request will remain Pending.
@@ -125,9 +132,11 @@
 
 1. Actors
     1. User
+1. Precondition
+    1. The User has done some noteworthy activity with a Request (making a Request or Accepting a Request)
 1. Basic Flow of Events
     1. The User can select to view a list of their Requests.
-    2. The list of Requests and statuses shown.
+    2. The Application shows a list of Requests and their status.
 
 ## User profile
 
@@ -139,13 +148,13 @@
     1. User
 1. Basic Flow of Events
     1. User specifies username and contact information.
-    2. User is prompted to set up a password.
+    2. The Application prompts the User to enter a password.
 1. Alternate Flow of Events
-    1. Username is already taken, or username is too short or too long.
-        1. Prompt the User to create a different username.
+    1. Username is already taken, or username length is too long or short.
+        1. The Application prompts the User to create a different username.
     1. Contact information already exists.
-        1. Inform User that contact information is already in the database.
-        2. Send User a text message with the username they set up before.
+        1. Inform User that Contact Information is already in the database.
+        2. Send User an email associated with the username they set up before.
 
 **US 03.02.01** Edit Profile Contact Information
 
@@ -153,10 +162,12 @@
 
 1. Actors
     1. User
+1. Precondition
+    1. The User already has an account.
 1. Basic Flow of Events
-    1. The User is shown their current contact information.
-    2. The User selected to edit the information.
-    3. The User enters the new information.
+    1. The Application shows the User their current Contact Information.
+    2. The User selects Contact Information they want to edit.
+    3. The Application prompts the User to specify their new Contact Information.
     4. The User confirms the edit and the changes are saved.
 1. Postconditions
     1. The User’s contact information has changed.
@@ -171,14 +182,11 @@
 1. Actors
     1. User
 1. Basic Flow of Events
-    1. User specifies username, phone number, and email.
-    2. User is prompted to set up a password.
+    1. The User enters a username.
+    2. The Application shows the User the Contact Information associated with the username.
 1. Alternate Flow of Events
-    1. Username is already taken.
-        1. Prompt the User to create a different username.
-    1. Email already exists.
-        1. Inform User that email is already in the database.
-        2. Send User an email with username that was set up before with an option to reset password.
+    1. Username does not exist.
+        1. The Application notifies the User that no Contact Information was found.
 
 ## Searching
 
@@ -189,8 +197,8 @@
 1. Actors
     1. Driver
 1. Basic Flow of Events
-    1. The Driver goes to the map view and is able to see all the Requests that are open.
-    2. The Driver is able to select the Request that they want to Accept.
+    1. The Application shows all Requests that are open to the Driver in map view.
+    2. The Driver selects the Requests that they want to Accept.
 1. Alternate Flow of Events
     1. The Driver sees a Request that has already been Accepted.
         1. Upon attempt to Accept the Request, the Driver is notified that the Request has been Accepted already.
@@ -205,7 +213,7 @@
     1. Driver
 1. Basic Flow of Events
     1. The Driver enters keywords to search for Requests.
-    2. Any Requests that contain any keywords in their description are shown.
+    2. The Application shows all Requests that contain the specified keywords
 
 ## Accepting
 
@@ -217,10 +225,10 @@
     1. Driver
 1. Basic Flow of Events
     1. Use Case: Rider Specifies Request Locations.
-    2. Driver Accepts a Request.
+    2. The Driver Accepts a Request.
     3. Use Case: Rider Confirms Driver Acceptance.
-    4. The Driver picks up the Rider at the Source Location, drops off Rider at the Destination Location.
-    5. Rider pays Driver upon completion of Request.
+    4. The Driver picks up the Rider at the Source Location and drops off Rider at the Destination Location.
+    5. The Application allows the Rider to pay the Driver when Request is completed.
 1. Alternate Flow of Events
     1. Driver cannot find the Rider at Source Location or cannot reach the Destination Location.
         1. Driver does not get paid.
