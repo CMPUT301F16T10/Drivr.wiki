@@ -70,6 +70,7 @@
 1. Alternate Flow of Events
     1. The Rider chooses not to cancel the Request.
         1. The Application does not take any Action.
+
 > Goal US 01.04.01
 
 
@@ -90,6 +91,7 @@
 1. Alternate Flow of Events
     1. The Rider cannot contact the Driver.
         1. The Rider will Confirm with another Driver.
+
 > Goal US 01.05.01
 
 
@@ -126,6 +128,7 @@
         1. Driver doesn’t get paid.
     1. Payment method fails.
         1. Find another payment method.
+
 > Goal US 01.07.01
 
 **UC 8** Rider Confirms Driver Acceptance
@@ -142,6 +145,7 @@
 1. Alternate Flow of Events
     1. User does not select a Driver.
         1. The Request will remain Pending.
+
 > Goal US 01.08.01
 
 ## Status
@@ -157,6 +161,7 @@
 1. Basic Flow of Events
     1. The User can select to view a list of their Requests.
     2. The Application shows a list of Requests and their status. 
+
 > Goal US 02.01.01
 
 ## User profile
@@ -176,6 +181,7 @@
     1. Contact information already exists.
         1. Inform User that Contact Information is already in the database.
         2. Send User an email associated with the username they set up before.
+
 > Goal US 03.01.01
 
 
