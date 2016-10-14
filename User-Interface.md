@@ -51,3 +51,6 @@ Clicking on the request information will show the request in more detail
 ### Currently Active Requests
 As the rider and driver fulfill the request, with users will be able to see the others location on the map. When the request is completed they will confirm completion and payment.
 >   [[https://github.com/CMPUT301F16T10/Drivr/blob/master/docs/UIMockups/11.1-Request%20Fulfillment.png]]
+
+Clicking on the complete buttons confirms the payment to the driver.
+>    [[https://github.com/CMPUT301F16T10/Drivr/blob/master/docs/UIMockups/13.1-RequestFulfillment.png]]
