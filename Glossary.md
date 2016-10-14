@@ -1,5 +1,7 @@
 **Accept**: The Driver acknowledges a Request from a Rider, indicating that the Driver is willing to fulfill the Request.
 
+**Account**: The User's personal collection of public and private information.
+
 **Application**: The blanket term including but limited to the interfaces, services, and features provided by the software.
 
 **Confirm**: The Rider acknowledges a Request Acceptance from a Driver, indicating that the Rider wants the Driver to fulfill the Request.
@@ -15,6 +17,8 @@
 **Geo-location**: A representation of a physical geological location.
 
 **GPS**: Global Positioning System, a satellite-based navigation system. When the User has this enabled, the Application is able to use their current Geo-location to help in setting the Source Location (Rider) or showing where the closest Requests are to them (Driver). 
+
+**Login**: A certified check with a username and password to gain access to one's User Account.
 
 **Mode**: The way the Application is shown to the user. What is shown depends on whether the User is a Rider or a Driver.
 
@@ -34,4 +38,4 @@
         
 **User**: Any person who enjoys the services offered by the app.
 
-**Username** A unique identifying name for the User.
+**Username**: A unique identifying name for the User.
