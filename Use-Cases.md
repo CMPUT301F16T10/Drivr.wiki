@@ -185,7 +185,7 @@
 > Goal US 03.01.01
 
 
-**US 03.02.01** Edit Profile Contact Information
+**UC 11** Edit Profile Contact Information
 
 >   As a User, I want to edit the contact information in my profile.
 
@@ -204,7 +204,9 @@
     1. The User cancels the operation before confirming the change.
         1. No changes are made.
 
-**US 03.03.01** Show Information For Another User
+> Goal US 03.01.02
+
+**UC 12** Show Information For Another User
 
 >   As a User, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
@@ -217,9 +219,12 @@
     1. Username does not exist.
         1. The Application notifies the User that no Contact Information was found.
 
+> Goal US 03.03.01
+
+
 ## Searching
 
-**US 04.01.01** Browse And Search Open Requests
+**UC 13** Browse And Search Open Requests
 
 >   As a Driver, I want to browse and search for open Requests by Geo-location.
 
@@ -233,6 +238,8 @@
         1. Upon attempt to Accept the Request, the Driver is notified that the Request has been Accepted already.
     1. The Driver Accepts the Request simultaneously with another Driver.
         1. The corresponding Rider receives multiple Acceptance notifications.
+
+> Goal US 04.01.01
 
 **US 04.02.01** Driver Searches Requests By Keyword
 
