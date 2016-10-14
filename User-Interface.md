@@ -8,7 +8,7 @@ An interactive prototype of the app can found at [Proto.io](https://pr.to/XO4XAA
 
 Existing Users can Log in
 
->   <img src="https://github.com/CMPUT301F16T10/Drivr/blob/master/docs/UIMockups/7.1-Login.png" width="50px" />
+>   <img src="https://github.com/CMPUT301F16T10/Drivr/blob/master/docs/UIMockups/7.1-Login.png" width="50%" />
 
 New users can sign up
 >   [[https://github.com/CMPUT301F16T10/Drivr/blob/master/docs/UIMockups/10.1-Sign%20Up.png]]
