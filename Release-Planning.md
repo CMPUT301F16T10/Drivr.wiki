@@ -13,11 +13,9 @@ _Using UML diagram we have made during Part 2 for implementing the important cla
 
 **October ??:** Implement TA feedback (1-2 days after it becomes available).
 
-**October 18:** At least 50% done non-UML parts of Project Part 3 (preferably 60-70%)
+**October 18:** At least 50% done UML for Project Part 3 (although I think we're kind of there?)
 
-**October 22:** Be done non-UML parts of Project Part 3
-
-**October 23:** Make sure UML is up-to-date with anything added during Part 3.
+**October 23:** Be 100% done UML for Project Part 3
 
 **_October 24: Project Part 3 Due_**
 
