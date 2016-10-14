@@ -239,9 +239,13 @@
 
 1. Actors
     1. Driver
+1. Preconditions
+    1. The Driver has Accepted a Request.
+    2. The Rider has not Confirmed the Request yet.
 1. Basic Flow of Events
-    1. The Driver is shown a list of all Requests, each Request showing whether it is Pending or Accepted.
-    2. The Driver selects a specific Request to view its description and locations.
+    1. The Driver is shown a list of all Pending Requests.
+    2. The Driver selects a specific Request.
+    3. The Application displays the Request's description and locations.
 
 **US 05.03.01** Driver Sees Confirmation
 
@@ -249,14 +253,19 @@
 
 1. Actors
     1. Driver
+1. Precondition
+    1. The Driver has Accepted a Request.
 1. Basic Flow of Events
-    1. Driver Accepts Request and the User Confirms the Request.
-    2. Driver receives a notification that his Acceptance was Confirmed.
-    3. Driver can see in his profile that his Acceptance was Confirmed.
+    1. The User Confirms the Request after it has been Accepted by the Driver.
+    2. The Application sends a notification that the Rider has Confirmed the Request.
+    3. Driver can see that his Acceptance was Confirmed.
+1. Postcondition
+    1. The Rider completes the trip with the Driver.
+    2. The Application deletes all other Pending Requests with other Drivers.
 1. Alternate Flow of Events
     1. The Driver’s Request is not Confirmed by the user.
         1. The Driver receives no notification.
-        2. The Driver’s Acceptance is deleted when the user completes the trip with another user.
+        2. The Application keeps the Request as pending, or deletes it if the Rider Confirms with another Driver.
 
 **US 05.04.01** Driver Offer Accepted
 
@@ -264,9 +273,11 @@
 
 1. Actors
     1. Driver
+1. Preconditions
+    1. The Driver Accepts a Request and the Rider Confirms with the Driver.
 1. Basic Flow of Events
     1. The Driver is notified of the Confirmation.
-    2. The Driver can select the notification to view more information about it.
+    2. The Application displays further information about the Request when the Driver selects it.
 
 ## Offline Behaviour
 
