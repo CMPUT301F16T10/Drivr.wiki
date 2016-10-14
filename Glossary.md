@@ -33,3 +33,5 @@
 **Rider**: A User that makes requests to Drivers.
         
 **User**: Any person who enjoys the services offered by the app.
+
+**Username** A unique identifying name for the User.
