@@ -38,7 +38,7 @@
     1. The Rider has made a Request.
     2. The Application notifies Drivers near the Source Location that there is a request nearby.
 1. Basic Flow of Events
-    1. The Driver accepts a Request
+    1. The Driver accepts a Request.
     2. The Application sends a notification to the Rider informing him/her that the request has been Accepted.
 1. Alternate Flow of Events
     1. Driver does not Accept Request.
@@ -71,12 +71,15 @@
     1. Rider
     2. Driver
 1. Preconditions
-    1. The Driver has accepted a Request
+    1. The Driver has accepted a Request.
 1. Basic Flow of Events
     1. Use Case: Notify Rider Request is Accepted.
-    2. The User looks up the account of the Driver
-    3. The Application shows the Rider the Contact Information of the Driver
-    4. The Rider attempts to contact the Driver
+    2. The User looks up the account of the Driver.
+    3. The Application shows the Rider the Contact Information of the Driver.
+    4. The Rider contacts the Driver.
+1. Alternate Flow of Events
+    1. The Rider cannot contact the Driver.
+        1. The Rider will Confirm with another Driver.
 
 **US 01.06.01** Rider Estimates Fare
 
@@ -133,7 +136,7 @@
 1. Actors
     1. User
 1. Precondition
-    1. The User has done some noteworthy activity with a Request (making a Request or Accepting a Request)
+    1. The User has done some noteworthy activity with a Request (making a Request or Accepting a Request).
 1. Basic Flow of Events
     1. The User can select to view a list of their Requests.
     2. The Application shows a list of Requests and their status.
@@ -172,7 +175,7 @@
 1. Postconditions
     1. The User’s contact information has changed.
 1. Alternate Flow of Events
-    1. The User cancels the operation before confirming the change
+    1. The User cancels the operation before confirming the change.
         1. No changes are made.
 
 **US 03.03.01** Show Information For Another User
@@ -213,7 +216,10 @@
     1. Driver
 1. Basic Flow of Events
     1. The Driver enters keywords to search for Requests.
-    2. The Application shows all Requests that contain the specified keywords
+    2. The Application shows all Requests that contain the specified keywords.
+1. Alternate Flow of Events
+    1. No Requests has the Keyword.
+        1. No Requests are displayed by the Application.
 
 ## Accepting
 
@@ -335,7 +341,7 @@
 1. Actors
     1. Driver
 1. Preconditions
-    1. The Driver is Offline
+    1. The Driver is Offline.
 1. Basic Flow of Events
     1. The Driver Accepts a Request while Offline.
     2. The Application saves the Acceptance locally.
@@ -353,9 +359,8 @@
 1. Preconditions
     1. Rider is in map view.
 1. Basic Flow of Events
-    1. The Rider is able to select a location on a map for a Source Location.
-    2. The Rider is able to select a location on a map for a Destination Location.
-    3. The Rider is able to use the two locations to create a Request.
+    1. The Rider selects a location on a map for a Source Location and Destination Location.
+    2. The Application allows the Rider to make a Request from the selected points.
 1. Postconditions
     1. The Rider changes a location on a map.
         1. The Request is updated to match the new locations.
@@ -366,7 +371,9 @@
 
 1. Actors
     1. Driver
+1. Preconditions
+    1. Driver is in map view.
 1. Basic Flow of Events
-    1. The Driver views a Request.
-    2. The Driver selects to view the locations.
-    3. A view with the start and end locations are shown to the driver.
+    1. The Application displays different Requests on a map to a Driver.
+    2. The Driver selects a Request to view the Source and Destination Locations.
+    3. The Application shows a view with the Start and Destination Locations.
