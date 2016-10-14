@@ -9,11 +9,11 @@
 ---
 ###**PROJECT PART 3 (“Object-Oriented Analysis/Design”)**
 
-_Using UML diagram we have made during Part 2 for implementing the important classes/interfaces/relationships._
+_Note: We already made a UML diagram during Part 2._
 
 **October ??:** Implement TA feedback (1-2 days after it becomes available).
 
-**October 18:** At least 50% done UML for Project Part 3 (although I think we're kind of there?)
+**October 18:** At least 50% done UML for Project Part 3 (although I think we've already reached that point)
 
 **October 23:** Be 100% done UML for Project Part 3
 
@@ -34,7 +34,7 @@ _Make sure to do test driven development and comment while doing the user storie
 
 **November 10:** Planned done date of Project Part 4
 + Have User Stories 5 (Accepting Requests) and User Stories 4 (Searching) done
-+ Update UML diagram to reflect changes
++ Update UML diagram to reflect any changes
 + Output partial JavaDoc from the comments
 + **Make sure that the code is demo-able!**
 
