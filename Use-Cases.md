@@ -1,4 +1,4 @@
-## Requests
+# Requests
 
 **UC 1** Rider Specifies Request Locations
 
@@ -6,9 +6,15 @@
 
 1. Actors
     1. Rider
+1. Triggers
+    1. Rider chooses to create a new Request.
+1. Preconditions
+    1. The Rider is at the Request input.
 1. Basic Flow of Events
     1. Rider specifies the Destination Location and the Source Location.
     2.  The Application displays the Destination and Source Location and the Rider is able to request a ride.
+1. Postconditions
+    1. A Request is made.
 1. Alternate Flow of Events
     1. Source Location and/or Destination Location doesn’t exist.
         1. Ask for valid location.
@@ -19,7 +25,9 @@
 
 1. Actors
     1. Rider
-1. Precondition
+1. Triggers
+    1. The Rider selects to view Requests.
+1. Preconditions
     1. The Rider has Requests that are Pending.
 1. Basic Flow of Events
     1. The Rider selects the Requests view from the application.
@@ -34,13 +42,16 @@
 
 1. Actors
     1. Rider
+1. Triggers
+    * The Rider is notified.
 1. Preconditions
     1. The Rider has made a Request.
     2. The Application notifies Drivers near the Source Location that there is a request nearby.
 1. Basic Flow of Events
     1. The Driver accepts a Request.
     2. The Application sends a notification to the Rider informing him/her that the request has been Accepted.
-
+1. Postconditions
+    1. The Rider is notified.
 1. Alternate Flow of Events
     1. Driver does not Accept Request.
         1. Another Driver Accepts the Request.
@@ -51,6 +62,8 @@
 
 1. Actors
     1. Rider
+1. Triggers
+    * The Rider wishes to Cancel a Request and selects the Requests.
 1. Preconditions
     1. The Rider has made one or more Requests.
 1. Basic Flow of Events
@@ -71,6 +84,8 @@
 1. Actors
     1. Rider
     2. Driver
+1. Triggers
+    * The Rider wishes to contact their Driver.
 1. Preconditions
     1. The Driver has accepted a Request.
 1. Basic Flow of Events
@@ -89,6 +104,8 @@
 1. Actors
     1. Rider
     2. Driver
+1. Triggers
+    1. Rider wishes to travel from one location to another.
 1. Basic Flow of Events
     1. Use Case: Rider Specifies Request Locations.
     2. An Application computes an estimated Fare based on the specified Source Location and Destination Location.
@@ -100,13 +117,17 @@
 
 1. Actors
     1. Rider
+1. Triggers
+    1. The Rider is notified that the Driver Accepted a Request.
 1. Preconditions
     1. A Driver Accepts a Request and agrees on a Fare with the Rider.
 1. Basic Flow of Events
     1. Use Case: Notify Rider Request Accepted.
-    2. Rider confirms with the Driver.
+    2. Rider Confirms with the Driver.
     2. Driver takes Rider to the desired location.
     3. The Application allows the Rider to pay.
+1. Postconditions
+    1. The Rider makes the payment.
 1. Alternate Flow of events
     1. Rider doesn’t make it to the Destination Location.
         1. Driver doesn’t get paid.
@@ -120,15 +141,21 @@
 1. Actors
     1. Rider
     2. Driver
+1. Triggers
+    1. The Rider is notified of the Driver's Acceptance.
+1. Preconditions
+    1. The driver Accepts a Request.
 1. Basic Flow of Events
     1. The Application shows the Rider a list of Drivers who has Accepted the Request.
     2. The Rider select one Driver from the list.
     3. The Application notifies the Driver that his Acceptance has been Confirmed and cancels remaining Drivers.
+1. Postconditions
+    1. The Rider Confirms a Driver.
 1. Alternate Flow of Events
     1. User does not select a Driver.
         1. The Request will remain Pending.
 
-## Status
+# Status
 
 **UC 9** User Request Status
 
@@ -136,13 +163,15 @@
 
 1. Actors
     1. User
-1. Precondition
+1. Triggers
+    1. The User selects to view Requests.
+1. Preconditions
     1. The User has done some noteworthy activity with a Request (making a Request or Accepting a Request).
 1. Basic Flow of Events
     1. The User can select to view a list of their Requests.
     2. The Application shows a list of Requests and their status.
 
-## User profile
+# User profile
 
 **UC 10** Create User Profile
 
@@ -150,6 +179,8 @@
 
 1. Actors
     1. User
+1. Triggers
+    1. User opens the Application for the first time or wishes to change an existing profile.
 1. Basic Flow of Events
     1. User specifies username and contact information.
     2. The Application prompts the User to enter a password.
@@ -166,7 +197,9 @@
 
 1. Actors
     1. User
-1. Precondition
+1. Triggers
+    1. User needs or wishes to edit their contact information.
+1. Preconditions
     1. The User already has an account.
 1. Basic Flow of Events
     1. The Application shows the User their current Contact Information.
@@ -185,14 +218,16 @@
 
 1. Actors
     1. User
+1. Triggers
+    1. User wish to view information associated with a username presented to them.
 1. Basic Flow of Events
-    1. The User enters a username.
+    1. The User views a username on screen and clicks the name.
     2. The Application shows the User the Contact Information associated with the username.
 1. Alternate Flow of Events
     1. Username does not exist.
         1. The Application notifies the User that no Contact Information was found.
 
-## Searching
+# Searching
 
 **UC 13** Browse And Search Open Requests
 
@@ -200,7 +235,12 @@
 
 1. Actors
     1. Driver
+1. Triggers
+    1. Driver wishes to find requests near them.
+1. Preconditions
+    1. The Driver is on the search input.
 1. Basic Flow of Events
+    1. The Driver enters a location.
     1. The Application shows all Requests that are open to the Driver in map view.
     2. The Driver selects the Requests that they want to Accept.
 1. Alternate Flow of Events
@@ -215,6 +255,10 @@
 
 1. Actors
     1. Driver
+1. Triggers
+    1. Driver wishes to find a request based on the description.
+1. Preconditions
+    1. The Driver is on the search input.
 1. Basic Flow of Events
     1. The Driver enters keywords to search for Requests.
     2. The Application shows all Requests that contain the specified keywords.
@@ -222,7 +266,7 @@
     1. No Requests has the Keyword.
         1. No Requests are displayed by the Application.
 
-## Accepting
+# Accepting
 
 **UC 15** Driver Receives Payment
 
@@ -230,6 +274,8 @@
 
 1. Actors
     1. Driver
+1. Triggers
+    1. Driver wants to Accepts a Request they wish to fulfill.
 1. Basic Flow of Events
     1. Use Case: Rider Specifies Request Locations.
     2. The Driver Accepts a Request.
@@ -246,6 +292,8 @@
 
 1. Actors
     1. Driver
+1. Triggers
+    1. Driver wishes to view current Requests.
 1. Preconditions
     1. The Driver has Accepted a Request.
     2. The Rider has not Confirmed the Request yet.
@@ -260,13 +308,15 @@
 
 1. Actors
     1. Driver
-1. Precondition
+1. Triggers
+    1. The Driver is notified of a Confirmed Request.
+1. Preconditions
     1. The Driver has Accepted a Request.
 1. Basic Flow of Events
     1. The User Confirms the Request after it has been Accepted by the Driver.
     2. The Application sends a notification that the Rider has Confirmed the Request.
     3. Driver can see that his Acceptance was Confirmed.
-1. Postcondition
+1. Postconditions
     1. The Rider completes the trip with the Driver.
     2. The Application deletes all other Pending Requests with other Drivers.
 1. Alternate Flow of Events
@@ -280,27 +330,34 @@
 
 1. Actors
     1. Driver
+1. Triggers
+    1. Notify Driver of Confirmed Request.
 1. Preconditions
-    1. The Driver Accepts a Request and the Rider Confirms with the Driver.
+    1. The Driver Accepts a Request
+    2. Rider Confirms an Accepted Request the Driver.
+1. Postconditions
+    1. The Driver receives a notification.
 1. Basic Flow of Events
     1. The Driver is notified of the Confirmation.
     2. The Application displays further information about the Request when the Driver selects it.
 
-## Offline Behaviour
+# Offline Behaviour
 
 **UC 19** View Confirmed Requests Offline
 
->   **US 08.01.01** As a Driver, I want to see Requests that I already Confirmed while Offline.
+>   **US 08.01.01** As a Driver, I want to see Requests that I already Accepted while Offline.
 
 1. Actors
     1. Driver
+1. Triggers
+    1. Driver wishes to view Requests they have Accepted.
 1. Preconditions
     1. The Driver is Offline.
-    2. The Driver has some Confirmed Requests.
+    2. The Driver has some Accepted Requests.
 1. Basic Flow of Events
-    1. The Driver selects Confirmed Requests list.
-    2. The most recent Confirmed Requests from the last time the Driver was Online are shown.
-1. Postcondition
+    1. The Driver selects Accepted Requests list.
+    2. The most recent Accepted Requests from the last time the Driver was Online are shown.
+1. Postconditions
     1. The Driver opens the Application again at some point in the future.
     2. The Offline list of Confirmed Requests are updated.
 
@@ -310,13 +367,15 @@
 
 1. Actors
     1. Rider
+1. Triggers
+    1. Rider wishes to view any Requests they have made.
 1. Preconditions
     1. The Rider is Offline.
     2. The Rider has already made some Requests.
 1. Basic Flow of Events
     1. The Rider selects to view the Requests.
     2. The most recent Requests from the last time the Rider was Online are shown.
-1. Postcondition
+1. Postconditions
     1. The Rider opens the Application again at some point in the future.
     2. The Requests will update to show any changes since the Rider was last Online.
 
@@ -326,11 +385,15 @@
 
 1. Actors
     1. Rider
+1. Triggers
+    1. Rider wishes to make a request.
 1. Preconditions
     1. The Rider is Offline.
 1. Basic Flow of Events
     1. The Rider makes Requests while Offline.
-    2. When the user goes Online again, the Application sends any Requests made Offline.
+    2. When the Application goes Online again, the Application sends any Requests made Offline.
+1. Postconditions
+    1. The Request is made.
 1. Alternate Flow of Events
     1. The Rider creates a Request then deletes it before going back Online.
         1. No Request is sent out.
@@ -341,15 +404,17 @@
 
 1. Actors
     1. Driver
+1. Triggers
+    1. The Driver wishes to Accept a Request.
 1. Preconditions
     1. The Driver is Offline.
 1. Basic Flow of Events
     1. The Driver Accepts a Request while Offline.
-    2. The Application saves the Acceptance locally.
+    2. The Application sends the Acceptance once it is Online again.
 1. Postconditions
-    1. The Driver becomes Online and the Request is registered.
+    1. The Request is registered.
 
-## Location
+# Location
 
 **UC 23** Rider Specifies Locations
 
@@ -357,14 +422,15 @@
 
 1. Actors
     1. Rider
+1. Triggers
+    1. Rider wishes to graphically specify Source and Destinations Locations.
 1. Preconditions
-    1. Rider is in map view.
+    1. Rider is viewing a map.
 1. Basic Flow of Events
     1. The Rider selects a location on a map for a Source Location and Destination Location.
     2. The Application allows the Rider to make a Request from the selected points.
 1. Postconditions
-    1. The Rider changes a location on a map.
-        1. The Request is updated to match the new locations.
+    1. The Request is updated to match the new locations.
 
 **UC 24** Driver View Locations
 
@@ -372,8 +438,10 @@
 
 1. Actors
     1. Driver
+1. Triggers
+    1. The Driver wishes to graphically view Source and Destination Locations.
 1. Preconditions
-    1. Driver is in map view.
+    1. Driver is viewing a map.
 1. Basic Flow of Events
     1. The Application displays different Requests on a map to a Driver.
     2. The Driver selects a Request to view the Source and Destination Locations.
