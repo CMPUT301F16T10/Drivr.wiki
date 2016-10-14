@@ -12,6 +12,7 @@
 1. Alternate Flow of Events
     1. Source Location and/or Destination Location doesn’t exist.
         1. Ask for valid location.
+
 > Goal US 01.01.01
 
 
