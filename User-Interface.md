@@ -1,7 +1,8 @@
-#Mock UI Layouts
+# Requests
 
-##Login and Sign Up
+### Login and Signup
+Existing Users can Log in
 
-Existing Users to the application can Login to the service
+[[https://github.com/CMPUT301F16T10/Drivr.wiki/UIMockups/7.1-Login.png]]
 
-New Users can create an account
+New users can sign up
