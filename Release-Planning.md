@@ -13,13 +13,13 @@
 
 _Note: We already made a UML diagram during Part 2._
 
-**October ??:** Implement TA feedback (1-2 days after it becomes available).
-
 **October 18:** At least 50% done UML for Project Part 3 (although I think we've already reached that point)
 
 > Classes, Relationships, and Interfaces between Classes are finalized.
 
 **October 23:** Be 100% done UML for Project Part 3
+
+Also have fully implemented TA feedback (Use Cases, UI, Storyboarding, Glossary)
 
 > Methods and Attributes are finalized.
 > Final notes and comments are useful and clear.  
