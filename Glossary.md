@@ -1,3 +1,5 @@
+**NOTE: STILL NEED TO IMPLEMENT TA FEEDBACK (categorize, do headers). REMOVE THIS LINE ONCE DONE.**
+
 **Accept**: The Driver acknowledges a Request from a Rider, indicating that the Driver is willing to fulfill the Request.
 
 **Account**: The User's personal collection of public and private information.
