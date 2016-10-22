@@ -42,7 +42,7 @@ _Make sure to do test driven development and comment while doing the user storie
 
 (25% done total project)
 
-**November 10:** Planned done date of Project Part 4
+**November 8:** Planned done date of Project Part 4
 + Have User Stories 5 (Accepting Requests) and User Stories 4 (Searching) done
 + Update UML diagram to reflect any changes
 + Output partial JavaDoc from the comments
@@ -50,7 +50,7 @@ _Make sure to do test driven development and comment while doing the user storie
 
 (50% done total project)
 
-**November 11-13:** Buffer days, used in two ways:
+**November 9-13:** Buffer days, used in two ways:
 + If done, clean up the code and continue working on the project to cut down the work needed for Project Part 5
 + If not done, use these days to finish up Project Part 4
 
@@ -67,21 +67,21 @@ _Make sure to do test driven development and comment while doing the user storie
 
 **November ??:** Implement TA feedback (1-2 days after it becomes available).
 
-**November 19:** 
+**November 18:** 
 + Have User Stories 3 (User Profile) and User Stories 2 (Status) done
 + Have the use case for User Story TBD (given after part 4) done
 
 (75% done project)
 
-**November 24:** Planned done date of Project Part 5
+**November 22:** Planned done date of Project Part 5
 + Have User Stories 8 (Offline behavior) and User Story TBD (given after Part 4) done
 + Update and finalize UML diagram
 + Output full JavaDoc
 + Confirm app works as intended
-+ Shoot the video demo for it
++ Shoot the video demo for it (may leave until 24th - day of next lab if we actually get to this point)
 
 (100% done project)
 
-**November 25-27:** Buffer days, used only if we’re running behind or we need to tidy up our project
+**November 23-27:** Buffer days, used only if we’re running behind or we need to tidy up our project
 
 **_November 28: Project Part 5 Due_**
