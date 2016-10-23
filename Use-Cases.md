@@ -65,15 +65,15 @@
 1. Preconditions
     1. The Rider has made one or more Requests.
 1. Postconditions
-    1. The Request is cancelled.
+    1. The Request is Cancelled.
 1. Basic Flow of Events
     1. Use Case: RiderViewRequests.
     2. The Rider selects a Request.
-    3. The system gives the option to cancel a Request.
-    4. The Rider chooses to cancel a Request.
-1. Alternate Flow of Events
-    1. The Rider chooses not to cancel the Request.
-        1. The Application does not take any Action.
+    3. The system gives the option to Cancel a Request.
+    4. The Rider chooses to Cancel a Request.
+1. Exceptions
+    * 4.0 The Rider chooses not to cancel the Request.
+    * 4.1 The Request is not Cancelled.
 
 **UC 5** ContactDriver
 
