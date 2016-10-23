@@ -23,10 +23,10 @@
 1. Exceptions
     * 2.0 User enter invalid start location
     * 2.1 System provides error message
-    * 2.2 Return to step 3
+    * 2.2 Return to step 2
     * 4.0 User enter invalid destination location
     * 4.1 System provides error message
-    * 4.2 Return to step 3
+    * 4.2 Return to step 4
 
 **UC 2** RiderViewRequests
 
@@ -94,7 +94,7 @@
     5. The Rider contacts the Driver.
 1. Exceptions
     * 3.0 The driver specified doesn't exist
-    * 3.1 System provides and error message
+    * 3.1 System provides an error message stating driver doesn't exist
     * 3.2 Return to step 3
 
 **UC 6** EstimateFare
@@ -131,7 +131,7 @@
     * 3.0 The Driver does not get the Rider to the Destination Location.
     * 3.1 The Rider does not need to pay.
     * 4.0 Rider doesn't have specified funds
-    * 4.1 Prompt Rider to enter new payment Info
+    * 4.1 System prompts Rider to enter new payment Info
 
 **UC 8** RiderConfirms
 
@@ -152,9 +152,9 @@
     3. The system notifies the Driver that his Acceptance has been Confirmed and notifies other Drivers that theirs has been Declined
 1. Exceptions
     * 2.0 Driver has canceled Request
-    * 2.1 Return to step 3
-    * 3.0 Driver has deleted their account
-    * 3.1 Return to step 3
+    * 2.1 Return to step 2
+    * 3.0 Accepted Driver has deleted their account
+    * 3.1 Return to step 2
 
 # Status
 
@@ -192,11 +192,11 @@
     5. The system creates User.
 1. Exceptions
     * 2.0 User enters invalid username
-    * 2.1 Display error message about username
+    * 2.1 Display error message about username's invalid requirements 
     * 2.2 Return to step 2
     * 3.0 Username is taken
-    * 3.1 Display Error message
-    * 3.2 Return to Step 3
+    * 3.1 Display Error message about username invalid availability 
+    * 3.2 Return to Step 2
     * 4.0 User enters invalid contact information
     * 4.1 Display error message about contact information
     * 4.2 Return to Step 4
@@ -256,16 +256,16 @@
     1. The system prompts Driver to enter a location
     2. The Driver enters a location or uses default location
     3. The system searches for all pending requests near location and shows all Requests that are open to the Driver in map view.
-    5. The Driver selects the Requests that they want to Accept.
+    4. The Driver selects the Requests that they want to Accept.
 * Exceptions
     * 2.0 The driver enters an invalid location
-    * 2.1 Display Error message
+    * 2.1 Display Error message about an invalid location
     * 2.2 Return to step 2
     * 3.0 No requests exists near Driver
-    * 3.1 Display Error message
+    * 3.1 Display Error message about no requests nearby
     * 3.2 Return driver to step 2
     * 4.0 Request has been Cancelled or Accepted
-    * 4.1 Display Error message
+    * 4.1 Display Error message that request no longer is valid
     * 4.2 Return Driver to step 2
 
 **UC 14** SearchesRequestsKeyword
@@ -285,6 +285,7 @@
 1. Exceptions
     * 3.0 No Requests have the keyword.
     * 3.1 No Requests are displayed.
+    * 3.2 Return to step 2.
 
 # Accepting
 
@@ -438,7 +439,10 @@
     2. The system queues the Request to be Accepted when back Online.
     3. The Driver goes online.
     4. The system registers the Acceptance.
-
+1. Exceptions
+    * 4.0 The request had been accepted or altered.
+    * 4.1 Display Error Message stating request is no longer valid.
+    
 # Location
 
 **UC 23** SpecifyGeoLocations
