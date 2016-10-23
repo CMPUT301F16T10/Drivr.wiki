@@ -1,6 +1,6 @@
 # Requests
 
-**UC 1** Rider Specifies Request Locations
+**UC 1** SpecifyRequestLocations
 
 >   **US 01.01.01** As a Rider, I want to request rides between two locations.
 
@@ -28,7 +28,7 @@
     * 4.1 System provides error message
     * 4.2 Return to step 3
 
-**UC 2** View Rider Requests
+**UC 2** RiderViewRequests
 
 >   **US 01.02.01** As a Rider, I want to see current Requests I have open.
 
@@ -41,7 +41,7 @@
 1. Basic Flow of Events
     1. The system shows the Rider a list of requests that have been made.
 
-**UC 3** Notify Rider Request Accepted
+**UC 3** RiderRequestAccepted
 
 >   **US 01.03.01** As a Rider, I want to be notified if my Request is Accepted.
 
@@ -52,9 +52,9 @@
     1. The Rider has made a Request.
     2. A Driver Accepts a Request made by the Rider.
 1. Basic Flow of Events
-    2. The system asynchronously notifies the Rider that the Request has been Accepted.
+    1. The system asynchronously notifies the Rider that the Request has been Accepted.
 
-**UC 4** Rider Cancels Requests
+**UC** 4 RiderCancelsRequest
 
 >   **US 01.04.01** As a Rider, I want to cancel Requests.
 
@@ -67,7 +67,7 @@
 1. Postconditions
     1. The Request is cancelled.
 1. Basic Flow of Events
-    1. Use Case: View Rider Request.
+    1. Use Case: RiderViewRequests.
     2. The Rider selects a Request.
     3. The system gives the option to cancel a Request.
     4. The Rider chooses to cancel a Request.
@@ -75,7 +75,7 @@
     1. The Rider chooses not to cancel the Request.
         1. The Application does not take any Action.
 
-**UC 5** Rider Contacts Driver
+**UC 5** ContactDriver
 
 >   **US 01.05.01** As a Rider, I want to be able to phone or email the Driver who Accepted a Request.
 
@@ -87,7 +87,7 @@
 1. Preconditions
     1. The Driver has accepted a Request.
 1. Basic Flow of Events
-    1. Use Case: Notify Rider Request is Accepted.
+    1. Use Case: RiderRequestAccepted.
     2. The system prompts user to enter Driver user-name
     3. The user enter Driver user-name
     4. The system searches for Driver specified and shows the Rider the Contact Information of the Driver.
@@ -97,7 +97,7 @@
     * 3.1 System provides and error message
     * 3.2 Return to step 3
 
-**UC 6** Rider Estimates Fare
+**UC 6** EstimateFare
 
 >   **US 01.06.01** As a Rider, I want an estimate of a fair fare to offer to Drivers.
 
@@ -107,14 +107,14 @@
 1. Triggers
     1. Rider wishes to travel from one location to another.
 1. Basic Flow of Events
-    1. Use Case: Rider Specifies Request Locations.
+    1. Use Case: SpecifyRequestLocations.
     2. The system computes an estimated Fare based on the specified Source Location and Destination Location and shows the Rider.
     3. The Rider may edit the estimate before submitting the offer.
 1. Exceptions
     * 3.0 The offer amount is not valid.
     * 3.1 Return to step 3
 
-**UC 7** Rider Confirms And Pays
+**UC 7** RiderPays
 
 >   **US 01.07.01** As a Rider, I want to Confirm the completion of a Request and enable payment.
 
@@ -123,7 +123,7 @@
 1. Triggers
     1. The Rider is notified that the Driver Accepted a Request.
 1. Basic Flow of Events
-    1. Use Case: Notify Rider Request Accepted.
+    1. Use Case: RiderRequestAccepted.
     2. Rider Confirms the Request.
     3. Driver takes Rider to the desired location.
     4. System allows Rider to pay.
@@ -133,7 +133,7 @@
     * 4.0 Rider doesn't have specified funds
     * 4.1 Prompt Rider to enter new payment Info
 
-**UC 8** Rider Confirms Driver Acceptance
+**UC 8** RiderConfirms
 
 >   **US 01.08.01** As a Rider, I want to Confirm a Driver's Acceptance. This allows us to choose from a list of Acceptances if more than one Driver Accepts simultaneously.
 
@@ -158,7 +158,7 @@
 
 # Status
 
-**UC 9** User Request Status
+**UC 9** RequestStatus
 
 >   **US 02.01.01** As a User, I want to see the status of a Request that I am involved in
 
@@ -176,7 +176,7 @@
 
 # User profile
 
-**UC 10** Create User Profile
+**UC 10** CreateProfile
 
 >   **US 03.01.01** As a User, I want a profile with a unique username and my contact information.
 
@@ -201,7 +201,7 @@
     * 4.1 Display error message about contact information
     * 4.2 Return to Step 4
 
-**UC 11** Edit Profile Contact Information
+**UC 11** EditProfile
 
 >   **US 03.02.01** As a User, I want to edit the contact information in my profile.
 
@@ -224,7 +224,7 @@
     * 5.0 The User cancels the operation before confirming the change.
     * 5.1 No changes are made.
 
-**UC 12** Show Information For Another User
+**UC 12** ShowUserInformation
 
 >   **US 03.03.01** As a User, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
@@ -242,7 +242,7 @@
 
 # Searching
 
-**UC 13** Browse And Search Open Requests
+**UC 13** BrowseOpenRequests
 
 >   **US 04.01.01** As a Driver, I want to browse and search for open Requests by Geo-location.
 
@@ -268,7 +268,7 @@
     * 4.1 Display Error message
     * 4.2 Return Driver to step 2
 
-**UC 14** Driver Searches Requests By Keyword
+**UC 14** SearchesRequestsKeyword
 
 >   **US 04.02.01** As a Driver, I want to browse and search for open Requests by keyword.
 
@@ -288,7 +288,7 @@
 
 # Accepting
 
-**UC 15** Driver Receives Payment
+**UC 15** ReceivePayment
 
 >   **US 05.01.01** As a Driver, I want to Accept a Request I agree with and Accept that offered payment upon completion.
 
@@ -297,9 +297,9 @@
 1. Triggers
     1. Driver wants to Accepts a Request they wish to fulfill.
 1. Basic Flow of Events
-    1. Use Case: Rider Specifies Request Locations.
+    1. Use Case: SpecifyRequestLocations.
     2. The Driver Accepts a Request.
-    3. Use Case: Rider Confirms Driver Acceptance.
+    3. Use Case: RiderConfirms.
     4. The Driver picks up the Rider at the Source Location and drops off Rider at the Destination Location.
     5. The system check drop off location is the destination location.
     6. The Rider pays the Driver when Request is completed.
@@ -307,7 +307,7 @@
     * 4.0 Rider does not make it to Destination Location
     * 4.1 Rider does not pay Driver
 
-**UC 16** Driver Views Requests
+**UC 16** ViewDriverRequests
 
 >   **US 05.02.01** As a Driver, I want to view a list of things I have Accepted that are Pending, each Request with its description, and locations.
 
@@ -324,7 +324,7 @@
     3. The Driver selects a specific Request.
     4. The system displays the Request's description and locations.
 
-**UC 17** Driver Sees Confirmation
+**UC 17** ViewConfirmation
 
 >   **US 05.03.01** As a Driver, I want to see if my Acceptance was Confirmed.
 
@@ -346,7 +346,7 @@
     * 1.0 The Rider does not Confirm the Request.
     * 1.1 The Driver sees the the Request has not been Confirmed.
 
-**UC 18** Driver Offer Accepted
+**UC 18** RequestConfirmed
 
 >   **US 05.04.01** As a Driver, I want to be notified if my ride offer was Confirmed.
 
@@ -370,7 +370,7 @@
 
 # Offline Behaviour
 
-**UC 19** View Confirmed Requests Offline
+**UC 19** ViewDriverRequestsOffline
 
 >   **US 08.01.01** As a Driver, I want to see Requests that I already Accepted while Offline.
 
@@ -388,7 +388,7 @@
     4. The most recent Accepted Requests from the last time the Driver was Online are shown.
 
 
-**UC 20** Rider View Requests Offline
+**UC 20** ViewRiderRequestsOffline
 
 >   **US 08.02.01** As a Rider, I want to see Requests that I have made while Offline.
 
@@ -404,7 +404,7 @@
     2. The most recent Requests from the last time the Rider was Online are shown.
 
 
-**UC 21** Rider Makes Pending Requests
+**UC 21** MakeRequestOffline
 
 >   **US 08.03.01** As a Rider, I want to make Requests that will be sent once I get connectivity again.
 
@@ -415,7 +415,7 @@
 1. Preconditions
     1. The Rider is Offline.
 1. Basic Flow of Events
-    1. Use Case: Rider Specifies Request Locations.
+    1. Use Case: SpecifyRequestLocations.
     2. The system queues the Request to made when back Online.
     2. The Rider goes Online.
     3. The system makes the Request.
@@ -423,7 +423,7 @@
     * 1.0 The Request is deleted before the Rider goes Online.
     * 1.1 The Request is not made.
 
-**UC 22** Driver Accepts Request Offline
+**UC 22** AcceptRequestOffline
 
 >   **US 08.04.01** As a Driver, I want to Accept Requests that will be sent once I get connectivity again.
 
@@ -441,7 +441,7 @@
 
 # Location
 
-**UC 23** Rider Specifies Locations
+**UC 23** SpecifyGeoLocations
 
 >   **US 10.01.01** As a Rider, I want to specify a start and end Geo-locations on a map for a Request.
 
@@ -461,7 +461,7 @@
     * 3.1 No Request is made.
 
 
-**UC 24** Driver View Locations
+**UC 24** ViewGeoLocations
 
 >   **US 10.02.01** As a Driver, I want to view start and end Geo-locations on a map for a Request.
 
