@@ -19,6 +19,14 @@
     6. System confirms starting locations and destination location
     7. User confirms starting location and destination location
     8. System creates request
+
+1. Exceptions 
+   3.0 User enter invalid starting location
+   3.1 System provides error message 
+   3.2 Return to step 3
+   5.0 User enter invalid destination location
+   5.1 System provides error message 
+   5.2 Return to step 3
    
 1. Postconditions
     1. A Request is made.
@@ -57,6 +65,7 @@
 1. Basic Flow of Events
     1. The Driver accepts a Request.
     2. The Application sends a notification to the Rider informing him/her that the request has been Accepted.
+
 1. Postconditions
     1. The Rider is notified.
 1. Alternate Flow of Events
@@ -103,8 +112,10 @@
     5. The Application shows the Rider the Contact Information of the Driver.
     6. The Rider contacts the Driver.
 1. Exceptions
-    4- The driver specified doesn't exist 
-      4.1 prompt user to enter driver user-name again
+    3 The driver specified doesn't exist 
+      3.1 System provides and error message 
+      3.2 Return to step 3
+
 1. Alternate Flow of Events
     1. The Rider cannot contact the Driver.
         1. The Rider will Confirm with another Driver.
@@ -139,6 +150,11 @@
     3. Driver takes Rider to the desired location.
     4. system confirms location is the desired location.
     5. The Application allows the Rider to pay.
+Exceptions
+    3 Rider is not taken to desired location
+      3.1 
+    5 Rider doesn't have specified funds
+      5.1 Prompt Rider to enter new payment Info
 
 1. Postconditions
     1. The Rider makes the payment.
@@ -166,6 +182,12 @@
     4. system confirms selected Driver
     5. The system notifies the Driver that his Acceptance has been Confirmed 
     6. The system notifies other Drivers that their request has been canceled.
+Exceptions
+    3 Driver has canceled Request
+      3.1 Return to step 3
+    4 Driver has deleted account
+      4.1 Return to step 3
+    
 1. Postconditions
     1. The Rider Confirms a Driver.
 1. Alternate Flow of Events
@@ -201,10 +223,23 @@
 1. Basic Flow of Events
     1. The system prompts User for username.
     2. User enters username.
-    3. The system prompts User for contact information.
-    4. The user enters contact information.
-    5. The system checks availability of username.
+    3. The system checks availability of username.
+    4. The system prompts User for contact information.
+    5. The user enters contact information.
     6. The system creates User.
+
+Exceptions
+    2 User enters invalid username
+      2.1 Display error message about username 
+      2.2 Return to step 2
+    3 Username is taken
+      3.1 Display Error message
+      3.2 Return to Step 3
+    5 User enters invalid contact information
+      5.1 Display error message about contact information
+      5.2 Return to Step 5
+    
+
 1. Alternate Flow of Events
     1. Username is already taken, or username length is too long or short.
         1. The Application prompts the User to create a different username.
@@ -230,6 +265,7 @@
     5. The User confirms the edit.
     6. The system updates contact information.
 
+
 1. Postconditions
     1. The User’s contact information has changed.
 1. Alternate Flow of Events
@@ -248,6 +284,11 @@
     1. The User views a username on screen and clicks the name.
     2. The system searches for user with username
     3. The Application shows the User the Contact Information associated with the username.
+Exception
+    2 The User no longer exists
+      2.1 Display Error Message of non-existent user
+      2.2 Exit 
+
 1. Alternate Flow of Events
     1. Username does not exist.
         1. The Application notifies the User that no Contact Information was found.
@@ -266,10 +307,21 @@
     1. The Driver is on the search input.
 1. Basic Flow of Events
     1. The system prompts Driver to enter a location
-    2. The Driver enters a location.
+    2. The Driver enters a location or uses default location
     3. The system searches for all pending requests near location
     4. The Application shows all Requests that are open to the Driver in map view.
     5. The Driver selects the Requests that they want to Accept.
+Exception
+    2 The driver enters an invalid location
+      2.1 Display Error message
+      2.2 Return to step 2
+    3 No requests exists near Driver
+      3.1 Display Error message
+      3.2 Return driver to step 2
+    5 Request has been cancelled/Accepeted
+      5.1 Display Error message
+      5.2 Return Driver to step 2 
+
 1. Alternate Flow of Events
     1. The Driver sees a Request that has already been Accepted.
         1. Upon attempt to Accept the Request, the Driver is notified that the Request has been Accepted already.
