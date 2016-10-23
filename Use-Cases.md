@@ -10,29 +10,23 @@
     1. Rider chooses to create a new Request.
 1. Preconditions
     1. The Rider is at the Request input.
-1. Basic Flow of Events
-    1. System prompts user to create a request
-    2. System prompts user for a starting location or chooses default location
-    3. User enters start location
-    4. System prompts user for a destination location
-    5. User enters a destination location
-    6. System confirms starting locations and destination location
-    7. User confirms starting location and destination location
-    8. System creates request
-
-1. Exceptions 
-   3.0 User enter invalid starting location
-   3.1 System provides error message 
-   3.2 Return to step 3
-   5.0 User enter invalid destination location
-   5.1 System provides error message 
-   5.2 Return to step 3
-   
 1. Postconditions
     1. A Request is made.
-1. Alternate Flow of Events
-    1. Source Location and/or Destination Location doesn’t exist.
-        1. Ask for valid location.
+1. Basic Flow of Events
+    1. System prompts user to create a request and asks user for a starting location or chooses default location
+    2. User enters start location
+    3. System prompts user for a destination location
+    4. User enters a destination location
+    5. System confirms starting locations and destination location
+    6. User confirms starting location and destination location
+    7. System creates request
+1. Exceptions
+    * 2.0 User enter invalid start location
+    * 2.1 System provides error message
+    * 2.2 Return to step 3
+    * 4.0 User enter invalid destination location
+    * 4.1 System provides error message
+    * 4.2 Return to step 3
 
 **UC 2** View Rider Requests
 
@@ -58,16 +52,15 @@
 1. Actors
     1. Rider
 1. Triggers
-    * The Rider is notified.
+    1. The Rider is notified.
 1. Preconditions
     1. The Rider has made a Request.
     2. The Application notifies Drivers near the Source Location that there is a request nearby.
+1. Postconditions
+    1. The Rider is notified.
 1. Basic Flow of Events
     1. The Driver accepts a Request.
     2. The Application sends a notification to the Rider informing him/her that the request has been Accepted.
-
-1. Postconditions
-    1. The Rider is notified.
 1. Alternate Flow of Events
     1. Driver does not Accept Request.
         1. Another Driver Accepts the Request.
@@ -79,16 +72,16 @@
 1. Actors
     1. Rider
 1. Triggers
-    * The Rider wishes to Cancel a Request and selects the Requests.
+    1. The Rider wishes to Cancel a Request and selects the Requests.
 1. Preconditions
     1. The Rider has made one or more Requests.
+1. Postconditions
+    1. The Request is cancelled.
 1. Basic Flow of Events
     1. Use Case: View Rider Request.
     2. The Rider selects a Request.
     3. The Application gives the option to cancel a Request.
     4. The Rider chooses to cancel a Request.
-1. Postconditions
-    1. The Request is cancelled.
 1. Alternate Flow of Events
     1. The Rider chooses not to cancel the Request.
         1. The Application does not take any Action.
@@ -101,21 +94,19 @@
     1. Rider
     2. Driver
 1. Triggers
-    * The Rider wishes to contact their Driver.
+    1. The Rider wishes to contact their Driver.
 1. Preconditions
     1. The Driver has accepted a Request.
 1. Basic Flow of Events
     1. Use Case: Notify Rider Request is Accepted.
     2. The system prompts user to enter Driver user-name
-    3. The user enter Driver user-name 
-    4. The system searches for Driver specified
-    5. The Application shows the Rider the Contact Information of the Driver.
-    6. The Rider contacts the Driver.
+    3. The user enter Driver user-name
+    4. The system searches for Driver specified and shows the Rider the Contact Information of the Driver.
+    5. The Rider contacts the Driver.
 1. Exceptions
-    3 The driver specified doesn't exist 
-      3.1 System provides and error message 
-      3.2 Return to step 3
-
+    * 3.0 The driver specified doesn't exist
+    * 3.1 System provides and error message
+    * 3.2 Return to step 3
 1. Alternate Flow of Events
     1. The Rider cannot contact the Driver.
         1. The Rider will Confirm with another Driver.
@@ -144,20 +135,17 @@
     1. The Rider is notified that the Driver Accepted a Request.
 1. Preconditions
     1. A Driver Accepts a Request and agrees on a Fare with the Rider.
+1. Postconditions
+    1. The Rider makes the payment.
 1. Basic Flow of Events
     1. Use Case: Notify Rider Request Accepted.
     2. Rider Confirms with the Driver.
     3. Driver takes Rider to the desired location.
     4. system confirms location is the desired location.
     5. The Application allows the Rider to pay.
-Exceptions
-    3 Rider is not taken to desired location
-      3.1 
-    5 Rider doesn't have specified funds
-      5.1 Prompt Rider to enter new payment Info
-
-1. Postconditions
-    1. The Rider makes the payment.
+1. Exceptions
+    * 5.0 Rider doesn't have specified funds
+    * 5.1 Prompt Rider to enter new payment Info
 1. Alternate Flow of events
     1. Rider doesn’t make it to the Destination Location.
         1. Driver doesn’t get paid.
@@ -175,21 +163,19 @@ Exceptions
     1. The Rider is notified of the Driver's Acceptance.
 1. Preconditions
     1. The driver Accepts a Request.
-1. Basic Flow of Events
-    1. The Application shows the Rider a list of Drivers who has Accepted the Request.
-    2. The system prompts user to select a Driver.
-    3. The Rider select one Driver from the list.
-    4. system confirms selected Driver
-    5. The system notifies the Driver that his Acceptance has been Confirmed 
-    6. The system notifies other Drivers that their request has been canceled.
-Exceptions
-    3 Driver has canceled Request
-      3.1 Return to step 3
-    4 Driver has deleted account
-      4.1 Return to step 3
-    
 1. Postconditions
     1. The Rider Confirms a Driver.
+1. Basic Flow of Events
+    1. The Application shows the Rider a list of Drivers who has Accepted the Request and prompts user to select a Driver.
+    2. The Rider select one Driver from the list.
+    3. system confirms selected Driver
+    4. The system notifies the Driver that his Acceptance has been Confirmed
+    5. The system notifies other Drivers that their request has been canceled.
+1. Exceptions
+    * 2.0 Driver has canceled Request
+    * 2.1 Return to step 3
+    * 3.0 Driver has deleted their account
+    * 3.1 Return to step 3
 1. Alternate Flow of Events
     1. User does not select a Driver.
         1. The Request will remain Pending.
@@ -227,19 +213,16 @@ Exceptions
     4. The system prompts User for contact information.
     5. The user enters contact information.
     6. The system creates User.
-
-Exceptions
-    2 User enters invalid username
-      2.1 Display error message about username 
-      2.2 Return to step 2
-    3 Username is taken
-      3.1 Display Error message
-      3.2 Return to Step 3
-    5 User enters invalid contact information
-      5.1 Display error message about contact information
-      5.2 Return to Step 5
-    
-
+1. Exceptions
+    * 2.0 User enters invalid username
+    * 2.1 Display error message about username
+    * 2.2 Return to step 2
+    * 3.0 Username is taken
+    * 3.1 Display Error message
+    * 3.2 Return to Step 3
+    * 5.0 User enters invalid contact information
+    * 5.1 Display error message about contact information
+    * 5.2 Return to Step 5
 1. Alternate Flow of Events
     1. Username is already taken, or username length is too long or short.
         1. The Application prompts the User to create a different username.
@@ -257,6 +240,8 @@ Exceptions
     1. User needs or wishes to edit their contact information.
 1. Preconditions
     1. The User already has an account.
+1. Postconditions
+    1. The User’s contact information has changed.
 1. Basic Flow of Events
     1. User clicks on profile
     2. The Application shows the User their current Contact Information.
@@ -264,10 +249,6 @@ Exceptions
     4. The Application prompts the User to specify their new Contact Information.
     5. The User confirms the edit.
     6. The system updates contact information.
-
-
-1. Postconditions
-    1. The User’s contact information has changed.
 1. Alternate Flow of Events
     1. The User cancels the operation before confirming the change.
         1. No changes are made.
@@ -284,11 +265,10 @@ Exceptions
     1. The User views a username on screen and clicks the name.
     2. The system searches for user with username
     3. The Application shows the User the Contact Information associated with the username.
-Exception
-    2 The User no longer exists
-      2.1 Display Error Message of non-existent user
-      2.2 Exit 
-
+1. Exceptions
+    * 2.0 The User no longer exists
+    * 2.1 Display Error Message of non-existent user
+    * 2.2 Exit
 1. Alternate Flow of Events
     1. Username does not exist.
         1. The Application notifies the User that no Contact Information was found.
@@ -311,17 +291,16 @@ Exception
     3. The system searches for all pending requests near location
     4. The Application shows all Requests that are open to the Driver in map view.
     5. The Driver selects the Requests that they want to Accept.
-Exception
-    2 The driver enters an invalid location
-      2.1 Display Error message
-      2.2 Return to step 2
-    3 No requests exists near Driver
-      3.1 Display Error message
-      3.2 Return driver to step 2
-    5 Request has been cancelled/Accepeted
-      5.1 Display Error message
-      5.2 Return Driver to step 2 
-
+* Exceptions
+    * 2.0 The driver enters an invalid location
+    * 2.1 Display Error message
+    * 2.2 Return to step 2
+    * 3.0 No requests exists near Driver
+    * 3.1 Display Error message
+    * 3.2 Return driver to step 2
+    * 5.0 Request has been Cancelled or Accepted
+    * 5.1 Display Error message
+    * 5.2 Return Driver to step 2
 1. Alternate Flow of Events
     1. The Driver sees a Request that has already been Accepted.
         1. Upon attempt to Accept the Request, the Driver is notified that the Request has been Accepted already.
@@ -395,15 +374,14 @@ Exception
     1. The Driver is notified of a Confirmed Request.
 1. Preconditions
     1. The Driver has Accepted a Request.
+1. Postconditions
+    1. The Rider completes the trip with the Driver.
+    2. The Application deletes all other Pending Requests with other Drivers.
 1. Basic Flow of Events
     1. The User Confirms the Request after it has been Accepted by the Driver.
     2. The system logs user confirmation.
     3. The Application sends a notification that the Rider has Confirmed the Request.
     4. Driver can see that his Acceptance was Confirmed.
-
-1. Postconditions
-    1. The Rider completes the trip with the Driver.
-    2. The Application deletes all other Pending Requests with other Drivers.
 1. Alternate Flow of Events
     1. The Driver’s Request is not Confirmed by the user.
         1. The Driver receives no notification.
@@ -424,7 +402,7 @@ Exception
     1. The Driver receives a notification.
 1. Basic Flow of Events
     1. The User accepts Driver's offer
-    2. System logs user acceptance 
+    2. System logs user acceptance
     3. System send notification to Driver of the Confirmation.
     4. The Application displays further information about the Request when the Driver selects it.
 
@@ -441,13 +419,14 @@ Exception
 1. Preconditions
     1. The Driver is Offline.
     2. The Driver has some Accepted Requests.
+1. Postconditions
+    1. The Driver opens the Application again at some point in the future.
+    2. The Offline list of Confirmed Requests are updated.
 1. Basic Flow of Events
     1. The Driver clicks on requests
     2. The Driver selects Accepted Requests list.
     3. The most recent Accepted Requests from the last time the Driver was Online are shown.
-1. Postconditions
-    1. The Driver opens the Application again at some point in the future.
-    2. The Offline list of Confirmed Requests are updated.
+
 
 **UC 20** Rider View Requests Offline
 
@@ -460,12 +439,13 @@ Exception
 1. Preconditions
     1. The Rider is Offline.
     2. The Rider has already made some Requests.
-1. Basic Flow of Events
-    1. The Rider selects to view the Requests.
-    2. The most recent Requests from the last time the Rider was Online are shown.
 1. Postconditions
     1. The Rider opens the Application again at some point in the future.
     2. The Requests will update to show any changes since the Rider was last Online.
+1. Basic Flow of Events
+    1. The Rider selects to view the Requests.
+    2. The most recent Requests from the last time the Rider was Online are shown.
+
 
 **UC 21** Rider Makes Pending Requests
 
@@ -477,13 +457,13 @@ Exception
     1. Rider wishes to make a request.
 1. Preconditions
     1. The Rider is Offline.
+1. Postconditions
+    1. The Request is made.
 1. Basic Flow of Events
     1. Use Case 1
     2. The system logs request
     3. The application connects to the INTERNET.
     4. The system sends any Requests made Offline.
-1. Postconditions
-    1. The Request is made.
 1. Alternate Flow of Events
     1. The Rider creates a Request then deletes it before going back Online.
         1. No Request is sent out.
@@ -498,12 +478,12 @@ Exception
     1. The Driver wishes to Accept a Request.
 1. Preconditions
     1. The Driver is Offline.
-1. Basic Flow of Events
-    1. The Driver Accepts a Request while Offline.
-    2. The application gets access to Internet.  
-    3. The system logs the Acceptance. 
 1. Postconditions
     1. The Request is registered.
+1. Basic Flow of Events
+    1. The Driver Accepts a Request while Offline.
+    2. The application gets access to Internet.
+    3. The system logs the Acceptance.
 
 # Location
 
@@ -517,11 +497,11 @@ Exception
     1. Rider wishes to graphically specify Source and Destinations Locations.
 1. Preconditions
     1. Rider is viewing a map.
+1. Postconditions
+    1. The Request is updated to match the new locations.
 1. Basic Flow of Events
     1. The Rider selects a location on a map for a Source Location and Destination Location.
     2. The Application allows the Rider to make a Request from the selected points.
-1. Postconditions
-    1. The Request is updated to match the new locations.
 
 **UC 24** Driver View Locations
 
