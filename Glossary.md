@@ -50,7 +50,11 @@
 
 **Cancelled**: The Rider has cancelled a Request made, indicating the Rider no longer requires the services of any Drivers.
 
+**Completed**: The Rider and Driver acknowledge that a Request by the Rider has been fulfilled and the Driver has been paid by the Rider.
+
 **Confirm**: The Rider acknowledges a Request Acceptance from a Driver, indicating that the Rider wants the Driver to fulfill the Request.
+
+**Declined**: The Rider has rejected a Driver which had accepted their Request.
 
 **Pending**: Describes any Request that has been made but not yet Accepted by the Driver and Confirmed by the Rider.
 
