@@ -9,3 +9,5 @@
 **Others**: ["Apps Like Uber" (from beebom.com)](http://beebom.com/apps-like-uber/)
 
 ["Eight Uber Competitors Reinventing Taxi Apps" (from businessofapps.com)](http://www.businessofapps.com/eight-uber-competitors-reinventing-taxi-apps/)
+
+**Google Direction Library** [https://github.com/akexorcist/Android-GoogleDirectionLibrary] 
