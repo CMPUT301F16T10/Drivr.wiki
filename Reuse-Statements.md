@@ -20,6 +20,6 @@
 1. 
     *  From: https://github.com/Clans/FloatingActionButton
     *  Author: Dmytro Tarianyk
-    *  Accesed: November 10, 2016
+    *  Accessed: November 10, 2016
     *  Library for the floating action button on the main activity
 
