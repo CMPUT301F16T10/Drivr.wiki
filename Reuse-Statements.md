@@ -10,6 +10,11 @@
     * Accessed: November 9, 2016
     * Used to make a ``TextWatcher`` that properly formats currency inputs
 
+3.  * From:  https://github.com/Clans/FloatingActionButton/issues/273
+    * Author: gwilli on GitHub
+    * Accessed: November 10, 2016
+    * Add support for vector drawables in older versions of android
+
 ## Library use
 
 1. 
