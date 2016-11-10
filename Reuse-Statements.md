@@ -1,3 +1,4 @@
+## Code Reuse and Online Sources
 1.  
     *   From: http://stackoverflow.com/a/27704368
     *   Author: Marco Bonechi
@@ -8,3 +9,12 @@
     * Author: ToddH, Paulo Rodrigues
     * Accessed: November 9, 2016
     * Used to make a ``TextWatcher`` that properly formats currency inputs
+
+## Library use
+
+1. 
+    *  From: https://github.com/Clans/FloatingActionButton
+    *  Author: Dmytro Tarianyk
+    *  Accesed: November 10, 2016
+    *  Library for the floating action button on the main activity
+
