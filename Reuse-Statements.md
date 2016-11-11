@@ -23,6 +23,7 @@
 5.  * From: http://stackoverflow.com/a/20000701
     * Author: yoah
     * Accessed: November 10, 2016
+    * Modified layout XML for having two equal width views beside each other
 
 ## Library use
 
