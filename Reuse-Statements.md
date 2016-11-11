@@ -15,6 +15,11 @@
     * Accessed: November 10, 2016
     * Add support for vector drawables in older versions of android
 
+4.  * From: https://guides.codepath.com/android/using-the-recyclerview
+    * Author: CodePath
+    * Accessed: November 10, 2016
+    * Got information on how to build an adapter for RecyclerView
+
 ## Library use
 
 1. 
