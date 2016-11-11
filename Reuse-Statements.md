@@ -20,6 +20,10 @@
     * Accessed: November 10, 2016
     * Got information on how to build an adapter for RecyclerView
 
+5.  * From: http://stackoverflow.com/a/20000701
+    * Author: yoah
+    * Accessed: November 10, 2016
+
 ## Library use
 
 1. 
