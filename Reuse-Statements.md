@@ -38,6 +38,7 @@
     *  Author: Dmytro Tarianyk
     *  Accessed: November 10, 2016
     *  Library for the floating action button on the main activity
+
 2.
     * From: https://github.com/akexorcist/Android-GoogleDirectionLibrary
     * Author: Akexorcist
