@@ -25,6 +25,12 @@
     * Accessed: November 10, 2016
     * Modified layout XML for having two equal width views beside each other
 
+6.  * From: http://stackoverflow.com/questions/1513485/how-do-i-get-the-current-gps-location-programmatically-in-android
+    * Author: Nirav Ranpara
+    * Accessed November 8, 2016
+    * Implements a GPS Tracker, to track user location
+
+
 ## Library use
 
 1. 
@@ -32,4 +38,9 @@
     *  Author: Dmytro Tarianyk
     *  Accessed: November 10, 2016
     *  Library for the floating action button on the main activity
+2.
+    * From: https://github.com/akexorcist/Android-GoogleDirectionLibrary
+    * Author: Akexorcist
+    * Accessed: November 10, 2016
+    * Library for the Direction Route.
 
