@@ -58,6 +58,14 @@ _Make sure to do test driven development and comment while doing the user storie
 + More improvements
 
 **_November 14: Project Part 4 Due_**
+## Implemented user Stories for Project part 4
+* US 01.01.01
+* US 01.02.01
+* US 03.01.01
+* US 03.02.01
+* US 10.01.01
+
+NOTE: elastic search is not working but the hooks for all user stories implementing search and maps are implemented and waiting to be populated by the database.
 
 **_November 15: Individual Task and Peer Review_ for Part 4**
 
