@@ -59,7 +59,7 @@
     * License: Apache 2.0
     * A RESTful engine.
 
-4.
+4.  
     * Jest Droid
     * From: https://github.com/searchbox-io/Jest/tree/master/jest-droid
     * Author: [Searchly](https://github.com/searchbox-io)
