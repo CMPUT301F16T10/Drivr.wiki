@@ -42,7 +42,6 @@
     * **FloatingActionButton**
     * From: https://github.com/Clans/FloatingActionButton
     * Author: Dmytro Tarianyk
-    * Accessed: November 10, 2016
     * License: Apache 2.0
     * Library for the floating action button on the main activity
 
@@ -50,7 +49,6 @@
     * **Android-GoogleDirectionLibrary**
     * From: https://github.com/akexorcist/Android-GoogleDirectionLibrary
     * Author: Akexorcist
-    * Accessed: November 10, 2016
     * License: Apache 2.0
     * Library for the Direction Route.
 
@@ -58,6 +56,12 @@
     * **Elasticsearch**
     * From: https://github.com/elastic/elasticsearch
     * Author: Elastic
-    * Accessed: November 10, 2016
     * License: Apache 2.0
     * A RESTful engine.
+
+4.
+    * **Jest Droid**
+    * From: https://github.com/searchbox-io/Jest/tree/master/jest-droid
+    * Author: [https://github.com/searchbox-io](Searchly)
+    * License: Apache 2.0
+    * An Android port of Jest
