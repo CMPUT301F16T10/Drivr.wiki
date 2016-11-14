@@ -54,6 +54,7 @@ _Make sure to do test driven development and comment while doing the user storie
 
 **November 14:** Project Part 4 completed
 + JavaDoc generated
++ UML updated
 + More improvements
 
 **_November 14: Project Part 4 Due_**
