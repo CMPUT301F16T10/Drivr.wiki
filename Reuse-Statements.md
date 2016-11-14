@@ -62,6 +62,6 @@
 4.
     * **Jest Droid**
     * From: https://github.com/searchbox-io/Jest/tree/master/jest-droid
-    * Author: [https://github.com/searchbox-io](Searchly)
+    * Author: [Searchly](https://github.com/searchbox-io)
     * License: Apache 2.0
     * An Android port of Jest
