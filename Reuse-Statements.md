@@ -30,6 +30,11 @@
     * Accessed November 8, 2016
     * Implements a GPS Tracker, to track user location
 
+7.  * From: http://stackoverflow.com/a/9255093
+    * Author: joneswah
+    * Accessed: November 13, 2016
+    * Allows the user profile to switch between textViews and EditText views where editing personal information.
+
 
 ## Library use
 
