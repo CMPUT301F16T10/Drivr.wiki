@@ -84,9 +84,13 @@ _Make sure to do test driven development and comment while doing the user storie
 
 **November 20:**
 + Have any issues from Part 4 fixed.
++ Have Driver mode Enabled 
 + Have anything left out from User Stories 1, 2, 3, 4, 5, 8, 10 implemented at this time.
 + Have ElasticSearch tests fixed.
 + Have User Story 8 (Offline Behaviour) fixed.
+
+**November 21:**
++ Have User Stories 13, 14, 15, 16, 17, 18, 19, 22 completed.
 
 **November 22:** Planned done date of Project Part 5
 + Have User Story TBD (given after Part 4) done
