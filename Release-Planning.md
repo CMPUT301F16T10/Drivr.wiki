@@ -38,7 +38,6 @@ _Make sure to do test driven development and comment while doing the user storie
 
 **November 10:** Project Status:
 + Requests implemented (covers User Story 1, 2, 5)
-+ Estimate fare based on distance (User Story 6)
 + User Profiles implemented (covers User Story 3)
 + Login screen implemented
 
@@ -57,6 +56,11 @@ _Make sure to do test driven development and comment while doing the user storie
 + JavaDoc generated
 + UML updated
 + More improvements
++ Estimate fare based on distance (covers User Story 6)
++ Show request status (covers User Story 9)
+    * Requires ElasticSearch to update
++ Edit profile (covers User Story 11)
++ Show start and end locations on a map (covers User Story 24)
 
 **_November 14: Project Part 4 Due_**
 ## Implemented user Stories for Project part 4
