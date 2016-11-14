@@ -4,6 +4,8 @@
 
 ###**PROJECT PART 2 ("Requirements Analysis, Prototyping, Project Plan")**
 
+Project Part 2 completed October 14.
+
 **_October 14: Project Part 2 Due_**
 
 **_October 16: Individual Task and Peer Review_ for Part 2**
@@ -11,23 +13,15 @@
 ---
 ###**PROJECT PART 3 (“Object-Oriented Analysis/Design”)**
 
-_Note: We already made a UML diagram during Part 2._
+_Note: We already made most of the UML diagram during Part 2._
 
-**October 18:** At least 50% done UML for Project Part 3 (although I think we've already reached that point)
+TA feedback completed October 23.
 
-> Classes, Relationships, and Interfaces between Classes are finalized.
-
-**October 23:** Be 100% done UML for Project Part 3
-
-Also have fully implemented TA feedback (Use Cases, UI, Storyboarding, Glossary)
-
-> Methods and Attributes are finalized.
-> Final notes and comments are useful and clear.  
-
+UML completed October 24.
 
 **_October 24: Project Part 3 Due_**
 
-**_October 26: Individual Task and Peer Review_ for Part 3**
+**_November 2: Individual Task and Peer Review_ for Part 3**
 
 ---
 ###**PROJECT PART 4 (“Half-way Prototype”)**
@@ -36,23 +30,31 @@ Also have fully implemented TA feedback (Use Cases, UI, Storyboarding, Glossary)
 
 _Make sure to do test driven development and comment while doing the user stories to make the test cases and JavaDoc parts much easier._
 
-**October/November ??:** Implement TA feedback (1-2 days after it becomes available).
+**No TA feedback to be implemented.**
 
-**November 1:** Have User Stories 1 (Requests) and User Stories 10 (Location) done
+**November 9:** Project Status:
++ User Interface implemented
++ Maps implemented (covers User Story 10)
 
-(25% done total project)
+**November 10:** Project Status:
++ Requests implemented (covers User Story 1, 2, 5)
++ User Profiles implemented (covers User Story 3)
++ Login screen implemented
 
-**November 8:** Planned done date of Project Part 4
-+ Have User Stories 5 (Accepting Requests) and User Stories 4 (Searching) done
-+ Update UML diagram to reflect any changes
-+ Output partial JavaDoc from the comments
-+ **Make sure that the code is demo-able!**
+**November 11:** Project Status:
++ Request improvement with map
++ User Profile improvement
 
-(50% done total project)
+**November 12:** Project Status:
++ ElasticSearch implemented (covers User Story 4 + related use cases involving requests and user profile)
++ Offline Behaviour implemented but not working? (covers User Story 8)
 
-**November 9-13:** Buffer days, used in two ways:
-+ If done, clean up the code and continue working on the project to cut down the work needed for Project Part 5
-+ If not done, use these days to finish up Project Part 4
+**November 13:** Project Status:
++ Several improvements
+
+**November 14:** Project Part 4 completed
++ JavaDoc generated
++ More improvements
 
 **_November 14: Project Part 4 Due_**
 
@@ -67,14 +69,18 @@ _Make sure to do test driven development and comment while doing the user storie
 
 **November ??:** Implement TA feedback (1-2 days after it becomes available).
 
-**November 18:** 
-+ Have User Stories 3 (User Profile) and User Stories 2 (Status) done
+**November 18:**
 + Have the use case for User Story TBD (given after part 4) done
++ Prepare project to be able to work with the new User Story (so changing anything necessary, i.e. requests)
 
-(75% done project)
+**November 20:**
++ Have any issues from Part 4 fixed.
++ Have anything left out from User Stories 1, 2, 3, 4, 5, 8, 10 implemented at this time.
++ Have ElasticSearch tests fixed.
++ Have User Story 8 (Offline Behaviour) fixed.
 
 **November 22:** Planned done date of Project Part 5
-+ Have User Stories 8 (Offline behavior) and User Story TBD (given after Part 4) done
++ Have User Story TBD (given after Part 4) done
 + Update and finalize UML diagram
 + Output full JavaDoc
 + Confirm app works as intended
