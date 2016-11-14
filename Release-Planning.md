@@ -38,6 +38,7 @@ _Make sure to do test driven development and comment while doing the user storie
 
 **November 10:** Project Status:
 + Requests implemented (covers User Story 1, 2, 5)
++ Estimate fare based on distance (User Story 6)
 + User Profiles implemented (covers User Story 3)
 + Login screen implemented
 
