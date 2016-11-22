@@ -167,6 +167,7 @@
 1. Preconditions
 	1. The Driver has Accepted the Rider's Request
 	2. The Driver has a valid vehicle
+        3. The Rider is at the Driver's Profile
 1. Postconditions
 	1. The Rider is at the vehicle information page
 1. Basic Flow of Events
