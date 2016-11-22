@@ -158,25 +158,25 @@
 
 **UC 9** ViewVehicle
 
->	**US 01.09.01** As a Rider, I should see a description of the Driver's vehicle.
+>	**US 01.09.01** As a Rider, I should see a description of the Driver's Vehicle.
 
 1. Actors
 	1. Rider
 1. Triggers
-	1. The Rider chooses an option to view a Driver's vehicle information.
+	1. The Rider chooses an option to view a Driver's Vehicle information.
 1. Preconditions
 	1. The Driver has Accepted the Rider's Request.
-	2. The Driver has a valid vehicle.
+	2. The Driver has a valid Vehicle.
         3. The Rider is at the Driver's Profile.
 1. Postconditions
-	1. The Rider is at the vehicle information page.
+	1. The Rider is at the Vehicle information page.
 1. Basic Flow of Events
 	1. Use Case: RiderRequestAccepted.
 	2. The Rider goes to the Driver's Profile.
-	3. The Rider selects an option to view the Driver's vehicle.
+	3. The Rider selects an option to view the Driver's Vehicle.
 1. Exceptions
-	* 3.0 The Driver obtains a new vehicle.
-	* 3.1 System displays old vehicle's information until the Driver updates their vehicle information.
+	* 3.0 The Driver obtains a new Vehicle.
+	* 3.1 System displays old Vehicle's information until the Driver updates their Vehicle information.
 
 **UC 10** ViewDriverRating
 
@@ -300,24 +300,24 @@
 
 **UC 16** AddVehicleInfo
 
->   **US 03.04.01** As a Driver, in my Profile I can provide details about the vehicle I drive.
+>   **US 03.04.01** As a Driver, in my Profile I can provide details about the Vehicle I drive.
 
 1. Actors
 	1. Driver
 1. Triggers
-	1. The Driver chooses an option to provide information for the vehicle that is used to complete requests.
+	1. The Driver chooses an option to provide information for the Vehicle that is used to complete requests.
 1. Preconditions
-	1. Driver has a legal and registered vehicle.
+	1. Driver has a legal and registered Vehicle.
 1. Postconditions
-	1. Driver's vehicle information is updated on the Driver's profile.
+	1. Driver's Vehicle information is updated on the Driver's profile.
 1. Basic Flow of Events
 	1. Driver is on their profile.
-	2. Driver selects an option to add/delete their vehicle information.
-	3. The Driver provides their vehicle information.
+	2. Driver selects an option to add/delete their Vehicle information.
+	3. The Driver provides their Vehicle information.
 1. Exceptions
-	* 3.0 The Driver obtains a new vehicle or changes a detail of the current vehicle.
-	* 3.1 System provides an option to delete the old vehicle's information.
-	* 3.2 Driver enters the new vehicle's information.
+	* 3.0 The Driver obtains a new Vehicle or changes a detail of the current Vehicle.
+	* 3.1 System provides an option to delete the old Vehicle's information.
+	* 3.2 Driver enters the new Vehicle's information.
 
 # Searching
 
