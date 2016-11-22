@@ -197,9 +197,26 @@
 	* 3.0 The Driver has no rating yet.
 	* 3.1 No rating is shown.
 
+**UC 11** RateDriver
+
+>	**US 01.11.01** As a Rider, I want to rate a Driver for his/her service (1-5).
+
+1. Actors
+	1. Rider
+1. Triggers
+	1. Rider has completed the trip with the Driver.
+1. Preconditions
+	1. Use Case: RiderPays.
+1. Postconditions
+	1. Driver's summary rating adjusts to account for the new rating.
+1. Basic Flow of Events
+	1. Rider goes to the Driver's profile.
+	2. Rider chooses an option to rate the Driver.
+	3. The Rider chooses a rating based on the Driver's services on a score from 1-5.
+
 # Status
 
-**UC 9** RequestStatus
+**UC 12** RequestStatus
 
 >   **US 02.01.01** As a User, I want to see the status of a Request that I am involved in
 
@@ -217,7 +234,7 @@
 
 # User profile
 
-**UC 10** CreateProfile
+**UC 13** CreateProfile
 
 >   **US 03.01.01** As a User, I want a profile with a unique username and my contact information.
 
@@ -242,7 +259,7 @@
     * 4.1 Display error message about contact information
     * 4.2 Return to Step 4
 
-**UC 11** EditProfile
+**UC 14** EditProfile
 
 >   **US 03.02.01** As a User, I want to edit the contact information in my profile.
 
@@ -265,7 +282,7 @@
     * 5.0 The User cancels the operation before confirming the change.
     * 5.1 No changes are made.
 
-**UC 12** ShowUserInformation
+**UC 15** ShowUserInformation
 
 >   **US 03.03.01** As a User, I want to, when a username is presented for a thing, retrieve and show its contact information.
 
