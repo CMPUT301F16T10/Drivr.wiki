@@ -42,6 +42,8 @@
 
 **Username**: A unique identifying name for the User.
 
+**Vehicle**: The Driver's Vehicle that is used exclusively or non-exclusively for completing the Riders' Requests.
+
 ---------------------------------------------------
 
 ##**Status**
