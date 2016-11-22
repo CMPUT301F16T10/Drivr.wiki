@@ -156,6 +156,27 @@
     * 3.0 Accepted Driver has deleted their account
     * 3.1 Return to step 2
 
+**UC 9** ViewVehicle
+
+>	**US 01.09.01** As a Rider, I should see a description of the Driver's vehicle
+
+1. Actors
+	1. Rider
+1. Triggers
+	1. The Rider chooses an option to view a Driver's vehicle information
+1. Preconditions
+	1. The Driver has Accepted the Rider's Request
+	2. The Driver has a valid vehicle
+1. Postconditions
+	1. The Rider is at the vehicle information page
+1. Basic Flow of Events
+	1. Use Case: RiderRequestAccepted
+	2. The Rider goes to the Driver's Profile
+	3. The Rider selects an option to view the Driver's vehicle
+1. Exceptions
+	* 3.0 The Driver obtains a new vehicle
+	* 3.1 System displays old vehicle's information until the Driver updates their vehicle information
+
 # Status
 
 **UC 9** RequestStatus
