@@ -298,6 +298,27 @@
     * 2.1 Display Error Message of non-existent user
     * 2.2 Exit
 
+**UC 16** AddVehicleInfo
+
+>	**US 03.04.01** As a Driver, in my Profile I can provide details about the vehicle I drive.
+
+1. Actors
+	1. Driver
+1. Triggers
+	1. The Driver chooses an option to provide information for the vehicle that is used to complete requests.
+1. Preconditions
+	1. Driver has a legal and registered vehicle.
+1. Postconditions
+	1. Driver's vehicle information is updated on the Driver's profile.
+1. Basic Flow of Events
+	1. Driver is on their profile.
+	2. Driver selects an option to add/delete their vehicle information.
+	3. The Driver provides their vehicle information.
+1. Exceptions
+	* 3.0 The Driver obtains a new vehicle or changes a detail of the current vehicle.
+	* 3.1 System provides an option to delete the old vehicle's information.
+	* 3.2 Driver enters the new vehicle's information.
+
 # Searching
 
 **UC 13** BrowseOpenRequests
