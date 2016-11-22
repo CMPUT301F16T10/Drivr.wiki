@@ -366,6 +366,26 @@
     * 3.1 No Requests are displayed.
     * 3.2 Return to step 2.
 
+**UC 19** FilterRequests
+
+>	**US 04.03.01** As a Driver, I should be able filter Request searches by price per KM and price.
+
+1. Actors
+	1. Driver
+1. Triggers
+	1. Driver chooses to apply filters Requests by price per KM and price, in addition to keywords.
+1. Preconditions
+	1. The Driver is on the search input.
+1. Basic Flow of Events
+	1. Use Case: SearchesRequestsKeyword.
+	2. The Driver provides filters that should be applied to all searches.
+	3. Only searches that apply to the filters are returned.
+1. Exceptions
+	* 2.0 The Driver provides no filters.
+	* 2.1 Request is returned according to the keyword searches only.
+	* 3.0 No searches apply to the filter supplied by the Driver.
+	* 3.1 No searches are returned to the Driver.
+
 # Accepting
 
 **UC 15** ReceivePayment
