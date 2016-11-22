@@ -386,6 +386,24 @@
 	* 3.0 No searches apply to the filter supplied by the Driver.
 	* 3.1 No searches are returned to the Driver.
 
+**UC 20** ViewRequestAdresses 
+
+>	**US 04.04.01** As a Driver, I should be able to see the addresses of the Requests.
+
+1. Actors
+	1. Driver
+1. Triggers
+	1. The Driver searches for Requests.
+1. Preconditions
+	1. The Driver is on the search input.
+1. Basic Flow of Events
+	1. Use Case: FilterRequests.
+	2. The Driver selects a Request to view.
+	3. The addresses are included when the Requests are shown to the Driver.
+1. Exceptions
+	* 3.0 There is no valid address at the Destination or Source Location.
+	* 3.1 The Request is returned as usual without the address.
+
 # Accepting
 
 **UC 15** ReceivePayment
