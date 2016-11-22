@@ -300,7 +300,7 @@
 
 **UC 16** AddVehicleInfo
 
->	**US 03.04.01** As a Driver, in my Profile I can provide details about the vehicle I drive.
+>   **US 03.04.01** As a Driver, in my Profile I can provide details about the vehicle I drive.
 
 1. Actors
 	1. Driver
@@ -321,7 +321,7 @@
 
 # Searching
 
-**UC 13** BrowseOpenRequests
+**UC 17** BrowseOpenRequests
 
 >   **US 04.01.01** As a Driver, I want to browse and search for open Requests by Geo-location.
 
@@ -347,7 +347,7 @@
     * 4.1 Display Error message that request no longer is valid
     * 4.2 Return Driver to step 2
 
-**UC 14** SearchesRequestsKeyword
+**UC 18** SearchesRequestsKeyword
 
 >   **US 04.02.01** As a Driver, I want to browse and search for open Requests by keyword.
 
