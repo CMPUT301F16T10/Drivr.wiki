@@ -178,6 +178,25 @@
 	* 3.0 The Driver obtains a new vehicle.
 	* 3.1 System displays old vehicle's information until the Driver updates their vehicle information.
 
+**UC 10** ViewDriverRating
+
+>	**US 01.10.01** As a Rider, I want to see some summary rating of the Drivers who accepted my offers.
+
+1. Actors
+	1. Rider
+1. Triggers
+	1. The Rider is on a Driver's profile.
+1. Preconditions
+	1. The Driver has Accepted the Rider's Request.
+	2. The Rider is viewing the Driver's Profile.
+1. Basic Flow of Events
+	1. Use Case: RiderRequestAccepted.
+	2. The Rider goes to the Driver's Profile.
+	3. System displays a summary rating of the Driver on their profile.
+1. Exceptions
+	* 3.0 The Driver has no rating yet.
+	* 3.1 No rating is shown.
+
 # Status
 
 **UC 9** RequestStatus
