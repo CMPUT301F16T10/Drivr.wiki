@@ -404,9 +404,27 @@
 	* 3.0 There is no valid address at the Destination or Source Location.
 	* 3.1 The Request is returned as usual without the address.
 
+**UC 21** ViewRequestAdresses 
+
+>	**US 04.05.01** As a Driver, I should be able to search by address or nearby an address.
+
+1. Actors
+	1. Driver
+1. Triggers
+	1. The Driver searches for Requests by address rather than by keyword.
+1. Preconditions
+	1. The Driver is on the search input.
+1. Basic Flow of Events
+	1. Driver enters an address to search input.
+	2. The system searches for any Requests containing the address.
+	3. The system returns all Requests containing the address.
+1. Exceptions
+	* 2.0 There are no Requests containing the address (either at the Destination or Source Location).
+	* 2.1 No Requests are returned.
+
 # Accepting
 
-**UC 15** ReceivePayment
+**UC 22** ReceivePayment
 
 >   **US 05.01.01** As a Driver, I want to Accept a Request I agree with and Accept that offered payment upon completion.
 
@@ -425,7 +443,7 @@
     * 4.0 Rider does not make it to Destination Location
     * 4.1 Rider does not pay Driver
 
-**UC 16** ViewDriverRequests
+**UC 23** ViewDriverRequests
 
 >   **US 05.02.01** As a Driver, I want to view a list of things I have Accepted that are Pending, each Request with its description, and locations.
 
@@ -442,7 +460,7 @@
     3. The Driver selects a specific Request.
     4. The system displays the Request's description and locations.
 
-**UC 17** ViewConfirmation
+**UC 24** ViewConfirmation
 
 >   **US 05.03.01** As a Driver, I want to see if my Acceptance was Confirmed.
 
@@ -464,7 +482,7 @@
     * 1.0 The Rider does not Confirm the Request.
     * 1.1 The Driver sees the the Request has not been Confirmed.
 
-**UC 18** RequestConfirmed
+**UC 25** RequestConfirmed
 
 >   **US 05.04.01** As a Driver, I want to be notified if my ride offer was Confirmed.
 
@@ -488,7 +506,7 @@
 
 # Offline Behaviour
 
-**UC 19** ViewDriverRequestsOffline
+**UC 26** ViewDriverRequestsOffline
 
 >   **US 08.01.01** As a Driver, I want to see Requests that I already Accepted while Offline.
 
@@ -506,7 +524,7 @@
     4. The most recent Accepted Requests from the last time the Driver was Online are shown.
 
 
-**UC 20** ViewRiderRequestsOffline
+**UC 27** ViewRiderRequestsOffline
 
 >   **US 08.02.01** As a Rider, I want to see Requests that I have made while Offline.
 
@@ -522,7 +540,7 @@
     2. The most recent Requests from the last time the Rider was Online are shown.
 
 
-**UC 21** MakeRequestOffline
+**UC 28** MakeRequestOffline
 
 >   **US 08.03.01** As a Rider, I want to make Requests that will be sent once I get connectivity again.
 
@@ -541,7 +559,7 @@
     * 1.0 The Request is deleted before the Rider goes Online.
     * 1.1 The Request is not made.
 
-**UC 22** AcceptRequestOffline
+**UC 29** AcceptRequestOffline
 
 >   **US 08.04.01** As a Driver, I want to Accept Requests that will be sent once I get connectivity again.
 
@@ -562,7 +580,7 @@
     
 # Location
 
-**UC 23** SpecifyGeoLocations
+**UC 30** SpecifyGeoLocations
 
 >   **US 10.01.01** As a Rider, I want to specify a start and end Geo-locations on a map for a Request.
 
@@ -582,7 +600,7 @@
     * 3.1 No Request is made.
 
 
-**UC 24** ViewGeoLocations
+**UC 31** ViewGeoLocations
 
 >   **US 10.02.01** As a Driver, I want to view start and end Geo-locations on a map for a Request.
 
