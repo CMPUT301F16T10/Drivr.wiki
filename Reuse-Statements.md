@@ -65,3 +65,11 @@
     * Author: [Searchly](https://github.com/searchbox-io)
     * License: Apache 2.0
     * An Android port of Jest.
+
+5.
+    * **MaterialRangeBar**
+    * From: https://github.com/oli107/material-range-bar
+    * Author: [AppyVet, Inc.](github.com/oli107/material-range-bar)
+    * License: Apache 2.0
+    * A material design range bar
+
