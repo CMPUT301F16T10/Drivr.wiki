@@ -35,6 +35,10 @@
     * Accessed: November 13, 2016
     * Allows the user profile to switch between textViews and EditText views where editing personal information.
 
+8.  * From: http://stackoverflow.com/a/29048271
+    * Author: Syeda Zunairah
+    * Accessed: November 29, 2016
+    * Creates a dialog box with an edit text to get the vehicle description.
 
 ## Library use
 
