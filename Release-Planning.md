@@ -156,19 +156,19 @@ _Note: We already made most of the UML diagram during Part 2._
 + ElasticSearch now returns search by Keyword, Location, Geolocation for only open requests (covers US 4 - UC 17, 18, 21)
 + Offline Behaviour now looks at stored OpenRequests gotten from ElasticSearch (completes US 8 - UC 29)
 + SearchRequest fully implemented and working (completes US 4 - UC 17, 18, 19, 21)
-+ Drivers for a request can now be viewed (covers US 1 - UC 9, 10)
-+ Drivers can now be emailed/called (covers US 1 - UC 5)
++ Drivers can now be emailed/called (completes US 1 - UC 5)
 + Release Planning updated (completes TA Feedback)
 
 **November 28:** Project Status:
-+ Riders can now confirm requests, Drivers can now accept requests (covers US 1 - UC 8 / US 5 - UC 22)
-+ Riders and Drivers receive notifications (covers US 1 - UC 3 / US 5 - UC 18)
-+ Requests can now be completed and the rider can rate the driver (covers US 1 - UC 7, 11)
-+ Requests can now be cancelled (just deletes them) (covers US 1 - UC 4)
-+ User Profile can now be updated and gotten (covers US 3 - UC 14, 15)
-+ Vehicle descriptions can now be updated and gotten (covers US 1 - UC 9 / US 3 - UC 16)
++ Riders can now confirm requests, Drivers can now accept requests (completes US 1 - UC 8 / US 5 - UC 22)
++ Riders and Drivers receive notifications (completes US 1 - UC 3 / US 5 - UC 18)
++ Requests can now be completed and the rider can rate the driver (completes US 1 - UC 7, 11)
++ Requests can now be cancelled (just deletes them) (completes US 1 - UC 4)
++ User Profile can now be updated and gotten (completes US 3 - UC 14, 15)
++ Vehicle descriptions can now be updated and gotten (completes US 1 - UC 9 / US 3 - UC 16)
 + Login activity now the first screen the user sees
-
++ Drivers for a request can now be viewed (completes US 1 - UC 9, 10)
++ (multiple drivers) (completes US 1 - UC 7)
 + Final iteration of the project for 301 uploaded
 + Second JavaDoc generated and uploaded
 + Reuse Statements updated and finished
@@ -187,13 +187,16 @@ _Note: We already made most of the UML diagram during Part 2._
 **January:**
 + Implement the ability to pay by credit card
 + Implement the mandatory use of passwords when creating an account and logging in
++ Implement ability for driver to indicate radius from geolocation to get open requests within
++ Implement ability for driver to choose between searching for source addresses or destination addresses
++ Implement ability for driver to choose only requests containing that specific address
 + Have all nearby requests appear on the main activity map if you're a driver
-+ Re-work Requests and ElasticSearch to prevent any possible conflict of overwriting
 + In general, more improvements and bug fixes to already existing code
 
 **February:**
 + Implement the User being able to store their home address in their user profile
 + Implement the User being able to store their favorite locations to use while making or searching for requests
++ Re-work Requests and ElasticSearch to prevent any possible conflict of overwriting
 + Get a new server to store ElasticSearch on
 + In general, more improvements and bug fixes to already existing code
 
