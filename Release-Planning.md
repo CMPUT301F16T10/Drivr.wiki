@@ -1,66 +1,109 @@
-**Note: When I say "user stories", I mean both the user stories and the use cases associated to those stories.**
+**Abbreviation Notes:**
+ + UI = User Interface
+ + US = User Story
+ + UC = Use Case
+ + Use Case numbers follow those [defined in our Wiki](https://github.com/CMPUT301F16T10/Drivr/wiki/Use-Cases)
 
 ---
+###**PROJECT PART 1**
 
+Project Part 1 completed September 29.
+
+---
 ###**PROJECT PART 2 ("Requirements Analysis, Prototyping, Project Plan")**
 
 Project Part 2 completed October 14.
 
-**_October 14: Project Part 2 Due_**
+**October 9:** Project Status:
++ UML started (for Part 3)
 
-**_October 16: Individual Task and Peer Review_ for Part 2**
+**October 10:** Project Status:
++ Wiki for project started
++ Base Android Studio project uploaded
++ All Use Cases started on Wiki
++ Glossary started on Wiki
+
+**October 11:** Project Status:
++ Glossary updated on Wiki
+
+**October 12:** Project Status:
++ Test Cases added to project
++ UML added to project (for Part 3)
+
+**October 13:** Project Status:
++ Full Release Planning added to Wiki
++ Test Cases updated for project
+
+**October 14:** Project Status:
++ Test Cases updated for project
++ Storyboard uploaded to Wiki
++ Use Cases updated on Wiki
++ Minor additions to Glossary and Release Planning.
+
+**_October 14: Project Part 2 Due & Submitted_**
+
+**_October 16: Individual Task and Peer Review_ for Part 2 (completed)**
 
 ---
 ###**PROJECT PART 3 (“Object-Oriented Analysis/Design”)**
 
 _Note: We already made most of the UML diagram during Part 2._
 
-TA feedback completed October 23.
+**October 21:** Project Status:
++ Updated Glossary for TA feedback
++ Updated Release Planning for TA feedback
++ Updated Test Cases for TA feedback
 
-UML completed October 24.
+**October 22:** Project Status:
++ Updated Use Cases for TA feedback (TA feedback fully complete)
 
-**_October 24: Project Part 3 Due_**
+**October 23:** Project Status:
++ Added Test Cases and ElasticSearch class for project
 
-**_November 2: Individual Task and Peer Review_ for Part 3**
+**October 24:** Project Status:
++ Finished UML for Part 3 added to project
+
+**_October 24: Project Part 3 Due & Submitted_**
+
+**_November 2: Individual Task and Peer Review_ for Part 3 (completed)**
 
 ---
 ###**PROJECT PART 4 (“Half-way Prototype”)**
 
 **_From October 25 to November 14 - 3 weeks_**
 
-_Make sure to do test driven development and comment while doing the user stories to make the test cases and JavaDoc parts much easier._
-
 **No TA feedback to be implemented.**
 
 **November 9:** Project Status:
 + User Interface implemented
-+ Maps implemented (covers User Story 10)
++ Maps implemented (covers US 10 - UC 30, 31)
 
 **November 10:** Project Status:
-+ Requests implemented (covers User Story 1, 2, 5)
-+ User Profiles implemented (covers User Story 3)
-+ Login screen implemented
++ Requests implemented
++ User Profiles UI implemented (covers US 3)
++ Login screen implemented (covers US 3 - UC 13)
 
 **November 11:** Project Status:
 + Request improvement with map
 + User Profile improvement
 
 **November 12:** Project Status:
-+ ElasticSearch implemented (covers User Story 4 + related use cases involving requests and user profile)
-+ Offline Behaviour implemented but not working? (covers User Story 8)
++ ElasticSearch implemented (covers US 1 - UC 1, 2, 4, 7, 8 / US 2 - UC 12 / US 3 - UC 13, 14, 15 / US 4 - UC 17, 18 / US 5 - UC 22, 23) 
++ Offline Behaviour implemented (US 8 - UC 26, 27, 28, 29)
+  * (Neither working due to a dependency issue - fixed in Part 5)
 
 **November 13:** Project Status:
 + Several improvements
 
 **November 14:** Project Part 4 completed
++ MockElasticSearch created for testing, emulates what would happen in ElasticSearch
 + JavaDoc generated
 + UML updated
 + More improvements
-+ Estimate fare based on distance (covers User Story 6)
-+ Show request status (covers User Story 9)
-    * Requires ElasticSearch to update
-+ Edit profile (covers User Story 11)
-+ Show start and end locations on a map (covers User Story 24)
++ Estimate fare based on distance (covers US 1 - UC 6)
++ Show request status (covers US 2 - UC 12)
++ Can edit the User Profile (covers US 3 - UC 14)
++ Show start and end locations on a map (covers US 10 - UC 30)
 
 **_November 14: Project Part 4 Due_**
 ## Implemented user Stories for Project part 4
@@ -79,33 +122,64 @@ NOTE: elastic search is not working but the hooks for all user stories implement
 
 **_November 15 to November 28 - 2 weeks_**
 
-_Make sure to do test driven development and comment while doing the user stories to make the test cases and JavaDoc parts much easier (like Part 4)._
+**November 18:** Project Status:
++ Vehicle Description and Ratings now stored in a User (US 1 - UC 9, 10, 11 / US 3 - UC 16)
 
-**November ??:** Implement TA feedback (1-2 days after it becomes available).
+**November 19:** Project Status:
++ ElasticSearch now stores locations for a request (US 4 - UC 20)
 
-**November 18:**
-+ Have the use case for User Story TBD (given after part 4) done
-+ Prepare project to be able to work with the new User Story (so changing anything necessary, i.e. requests)
+**November 20:** Project Status:
++ First dependency fix for ElasticSearch applied
++ ElasticSearch test cases fixed
++ Login activity fixed to work with ElasticSearch
 
-**November 20:**
-+ Have any issues from Part 4 fixed.
-+ Have Driver mode Enabled 
-+ Have anything left out from User Stories 1, 2, 3, 4, 5, 8, 10 implemented at this time.
-+ Have ElasticSearch tests fixed.
-+ Have User Story 8 (Offline Behaviour) fixed.
+**November 21:** Project Status:
++ Second (and final) dependency fix for ElasticSearch applied
 
-**November 21:**
-+ Have User Stories 13, 14, 15, 16, 17, 18, 19, 22 completed.
+**November 22:** Project Status:
++ Use Cases 9, 10, 11, 16, 19, 20, 21 added to Wiki
 
-**November 22:** Planned done date of Project Part 5
-+ Have User Story TBD (given after Part 4) done
-+ Update and finalize UML diagram
-+ Output full JavaDoc
-+ Confirm app works as intended
-+ Shoot the video demo for it (may leave until 24th - day of next lab if we actually get to this point)
+**November 23:** Project Status:
++
 
-(100% done project)
 
-**November 23-27:** Buffer days, used only if we’re running behind or we need to tidy up our project
+**November 24:** Project Status:
++
 
-**_November 28: Project Part 5 Due_**
+
+**November 25:** Project Status:
++
+
+**November 26:** Project Status:
+
+**November 27:** Project Status:
++ SearchRequest fully implemented and working (completes US 4 - UC 17, 18, 19, 21)
++ Release Planning updated
+
+**November 28:** Project Status:
++ Final iteration of the project for 301 uploaded
++ UML updated and finished
++ Release Planning updated and finished
+
+**_November 28: Project Part 5 Due & Submitted_**
+
+**_November 29: Individual Task and Peer Review_ for Part 5**
+
+---
+###**FUTURE ITERATIONS**
+
+**December:** Hiatus on project due to finals + Christmas
+
+**January:**
++ Implement the ability to pay by credit card
++ Implement the mandatory use of passwords when creating an account and logging in
++ Have all nearby requests appear on the main activity map if you're a driver
++ Re-work Requests and ElasticSearch to prevent any possible conflict of overwriting
+
+**February:**
++ Implement the User being able to store their home address in their user profile
++ Implement the User being able to store their favorite locations to use while making or searching for requests
++ 
+
+**March:**
++ Release the final product to the population
