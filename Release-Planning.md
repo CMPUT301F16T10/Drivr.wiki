@@ -163,10 +163,11 @@ _Note: We already made most of the UML diagram during Part 2._
 **November 28:** Project Status:
 + Riders can now confirm requests, Drivers can now accept requests (covers US 1 - UC 8 / US 5 - UC 22)
 + Riders and Drivers receive notifications (covers US 1 - UC 3 / US 5 - UC 18)
-+ Requests can now be completed (covers US 1 - UC 7)
++ Requests can now be completed and the rider can rate the driver (covers US 1 - UC 7, 11)
 + Requests can now be cancelled (just deletes them) (covers US 1 - UC 4)
 + User Profile can now be updated and gotten (covers US 3 - UC 14, 15)
 + Vehicle descriptions can now be updated and gotten (covers US 1 - UC 9 / US 3 - UC 16)
++ Login activity now the first screen the user sees
 
 + Final iteration of the project for 301 uploaded
 + Second JavaDoc generated and uploaded
