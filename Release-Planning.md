@@ -158,11 +158,11 @@ _Note: We already made most of the UML diagram during Part 2._
 + Requests can be completed and deleted (completes US 1 - UC 4, 7)
 + Drivers for a request can now be viewed (covers US 1 - UC 9, 10)
 + Drivers can now be emailed/called (covers US 1 - UC 5)
-+ Riders can now confirm requests, Drivers can now accept requests (covers US 1 - UC 8 / US 5 - UC 22)
 + Release Planning updated (completes TA Feedback)
 
 **November 28:** Project Status:
-+ (final stuff here!)
++ Riders can now confirm requests, Drivers can now accept requests (covers US 1 - UC 8 / US 5 - UC 22)
++ Riders and Drivers receive notifications (covers US 1 - UC 3 / US 5 - UC 18)
 + Final iteration of the project for 301 uploaded
 + Second JavaDoc generated and uploaded
 + Reuse Statements updated and finished
