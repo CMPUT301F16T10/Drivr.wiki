@@ -168,7 +168,7 @@ _Note: We already made most of the UML diagram during Part 2._
 + Vehicle descriptions can now be updated and gotten (completes US 1 - UC 9 / US 3 - UC 16)
 + Login activity now the first screen the user sees
 + Drivers for a request can now be viewed (completes US 1 - UC 9, 10)
-+ (multiple drivers) (completes US 1 - UC 7)
++ Rider can now choose from multiple drivers (completes US 1 - UC 8)
 + Final iteration of the project for 301 uploaded
 + Second JavaDoc generated and uploaded
 + Reuse Statements updated and finished
@@ -202,4 +202,5 @@ _Note: We already made most of the UML diagram during Part 2._
 
 **March:**
 + Extensively test the product, fix any last bugs that are found
++ Rename app to something that hasn't been used before for this type of service
 + Release the final product to the population
