@@ -35,6 +35,7 @@ Project Part 1 completed September 29.
 **October 14:** Project Status:
 + Test Cases updated for project
 + Storyboard uploaded to Wiki
++ UI uploaded to Wiki
 + Use Cases updated on Wiki
 + Minor additions to Glossary and Release Planning.
 
@@ -155,7 +156,6 @@ _Note: We already made most of the UML diagram during Part 2._
 + ElasticSearch now returns search by Keyword, Location, Geolocation for only open requests (covers US 4 - UC 17, 18, 21)
 + Offline Behaviour now looks at stored OpenRequests gotten from ElasticSearch (completes US 8 - UC 29)
 + SearchRequest fully implemented and working (completes US 4 - UC 17, 18, 19, 21)
-+ Requests can be completed and deleted (completes US 1 - UC 4, 7)
 + Drivers for a request can now be viewed (covers US 1 - UC 9, 10)
 + Drivers can now be emailed/called (covers US 1 - UC 5)
 + Release Planning updated (completes TA Feedback)
@@ -163,6 +163,7 @@ _Note: We already made most of the UML diagram during Part 2._
 **November 28:** Project Status:
 + Riders can now confirm requests, Drivers can now accept requests (covers US 1 - UC 8 / US 5 - UC 22)
 + Riders and Drivers receive notifications (covers US 1 - UC 3 / US 5 - UC 18)
++ Requests can now be completed (covers US 1 - UC 7)
 + Final iteration of the project for 301 uploaded
 + Second JavaDoc generated and uploaded
 + Reuse Statements updated and finished
