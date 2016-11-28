@@ -196,6 +196,7 @@ _Note: We already made most of the UML diagram during Part 2._
 **February:**
 + Implement the User being able to store their home address in their user profile
 + Implement the User being able to store their favorite locations to use while making or searching for requests
++ Make ElasticSearch a global variable to better work with the activities and offline behaviour
 + Re-work Requests and ElasticSearch to prevent any possible conflict of overwriting
 + Get a new server to store ElasticSearch on
 + In general, more improvements and bug fixes to already existing code
