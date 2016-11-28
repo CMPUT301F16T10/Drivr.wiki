@@ -77,3 +77,16 @@
     * License: Apache 2.0
     * A material design range bar
 
+6.  
+    * **Robolectric**
+    * From: https://github.com/robolectric/robolectric
+    * Author: [Robolectric](https://github.com/robolectric)
+    * License: MIT
+    * A testing framework for tests.
+
+7.  
+    * **Mockito**
+    * From: https://github.com/mockito/mockito
+    * Author: [Mockito](https://github.com/mockito)
+    * License: MIT
+    * A mocking framework for tests.
