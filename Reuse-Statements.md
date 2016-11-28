@@ -37,8 +37,16 @@
 
 8.  * From: http://stackoverflow.com/a/29048271
     * Author: Syeda Zunairah
-    * Accessed: November 29, 2016
+    * Accessed: November 27, 2016
     * Creates a dialog box with an edit text to get the vehicle description.
+
+9.  * From: //http://stackoverflow.com/questions/8701634/send-email-intent
+    * Author: dira
+    * Accessed: November 28,2016
+    * Start Email Intent
+
+10. * 
+
 
 ## Library use
 
