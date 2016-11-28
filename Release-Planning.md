@@ -72,18 +72,24 @@ _Note: We already made most of the UML diagram during Part 2._
 
 **No TA feedback had to be implemented.**
 
+**November 8:** Project Status:
++ Request in a Request List UI implemented (covers US 1 - UC 2, 5 / US 2 - UC 12 / US 4 - UC 17, 18 / US 5 - UC 23, 24)
+
 **November 9:** Project Status:
-+ User Interface implemented
++ Preliminary UI for whole app implemented
++ Making requests implemented (covers US 1 - UC 1)
 + Maps implemented (covers US 10 - UC 30, 31)
 
 **November 10:** Project Status:
-+ Requests implemented
++ Request List UI implemented (covers US 1, US 5)
 + User Profiles UI implemented (covers US 3)
 + Login screen implemented (covers US 3 - UC 13)
++ Maps improvements (covers US 10 - UC 30, 31)
++ In general, UI improvements and code fixes throughout the app
 
 **November 11:** Project Status:
-+ Request improvement with map
-+ User Profile improvement
++ Individual request UI now contain the map of the request (covers US 10 - UC 31)
++ User Profile can now be edited (covers US 3 - UC 14)
 
 **November 12:** Project Status:
 + ElasticSearch implemented (covers US 1 - UC 1, 2, 4, 7, 8 / US 2 - UC 12 / US 3 - UC 13, 14, 15 / US 4 - UC 17, 18 / US 5 - UC 22, 23) 
@@ -91,29 +97,21 @@ _Note: We already made most of the UML diagram during Part 2._
   * (Neither working due to a dependency issue - fixed in Part 5)
 
 **November 13:** Project Status:
-+ Several improvements
++ First JavaDoc generated and uploaded
++ Attempts to fix dependency issues
++ Small fixes to the code
 
-**November 14:** Project Part 4 completed
-+ MockElasticSearch created for testing, emulates what would happen in ElasticSearch
-+ JavaDoc generated
-+ UML updated
-+ More improvements
-+ Estimate fare based on distance (covers US 1 - UC 6)
-+ Show request status (covers US 2 - UC 12)
-+ Can edit the User Profile (covers US 3 - UC 14)
-+ Show start and end locations on a map (covers US 10 - UC 30)
+**November 14:** Project Status:
++ MockElasticSearch created for test demo, emulates what would happen with a working ElasticSearch
++ Requests now show an estimate fare (completes US 1 - UC 6)
++ UML updated and uploaded
++ Reuse Statements updated
++ Release Planning updated
++ Small fixes to the code
 
-**_November 14: Project Part 4 Due_**
-## Implemented user Stories for Project part 4
-* US 01.01.01
-* US 01.02.01
-* US 03.01.01
-* US 03.02.01
-* US 10.01.01
+**_November 14: Project Part 4 Due & Completed_**
 
-NOTE: elastic search is not working but the hooks for all user stories implementing search and maps are implemented and waiting to be populated by the database.
-
-**_November 15: Individual Task and Peer Review_ for Part 4**
+**_November 15: Individual Task and Peer Review_ for Part 4 (completed)**
 
 ---
 ###**PROJECT PART 5 (“Final Prototype”)**
@@ -157,12 +155,17 @@ NOTE: elastic search is not working but the hooks for all user stories implement
 + ElasticSearch now returns search by Keyword, Location, Geolocation for only open requests (covers US 4 - UC 17, 18, 21)
 + Offline Behaviour now looks at stored OpenRequests gotten from ElasticSearch (completes US 8 - UC 29)
 + SearchRequest fully implemented and working (completes US 4 - UC 17, 18, 19, 21)
-+ (more stuff here!)
++ Requests can be completed and deleted (completes US 1 - UC 4, 7)
++ Drivers for a request can now be viewed (covers US 1 - UC 9, 10)
++ Drivers can now be emailed/called (covers US 1 - UC 5)
++ Riders can now confirm requests, Drivers can now accept requests (covers US 1 - UC 8 / US 5 - UC 22)
 + Release Planning updated (completes TA Feedback)
 
 **November 28:** Project Status:
 + (final stuff here!)
 + Final iteration of the project for 301 uploaded
++ Second JavaDoc generated and uploaded
++ Reuse Statements updated and finished
 + UML updated and finished
 + Release Planning updated and finished
 
@@ -186,8 +189,8 @@ NOTE: elastic search is not working but the hooks for all user stories implement
 + Implement the User being able to store their home address in their user profile
 + Implement the User being able to store their favorite locations to use while making or searching for requests
 + Get a new server to store ElasticSearch on
-+ In general, final improvements and bug fixes to already existing code
++ In general, more improvements and bug fixes to already existing code
 
 **March:**
-+ Extensively 
++ Extensively test the product, fix any last bugs that are found
 + Release the final product to the population
