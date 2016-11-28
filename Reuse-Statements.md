@@ -45,7 +45,10 @@
     * Accessed: November 28,2016
     * Start Email Intent
 
-10. * 
+10. * From: http://stackoverflow.com/a/25651938
+    * Author: nyx
+    * Accessed: November 28, 2016
+    * Hide the 3-dot action bar menu
 
 
 ## Library use
