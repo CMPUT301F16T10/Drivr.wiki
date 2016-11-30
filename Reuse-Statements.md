@@ -50,6 +50,10 @@
     * Accessed: November 28, 2016
     * Hide the 3-dot action bar menu
 
+11. * From: http://stackoverflow.com/q/16491631
+    * Author: Cilenco
+    * Accessed: November 27, 2016
+    * Setup the broadcast receiver and notification builder. How to make notifications.
 
 ## Library use
 
@@ -101,3 +105,10 @@
     * Author: [Mockito](https://github.com/mockito)
     * License: MIT
     * A mocking framework for tests.
+
+8. 
+    * **Material Design Icons**
+    * From: https://github.com/google/material-design-icons/
+    * Author: [Google](https://github.com/google)
+    * License: Apache 2.0
+    * These are Google's official material Icons. We used them throughout our application including our Icon.
